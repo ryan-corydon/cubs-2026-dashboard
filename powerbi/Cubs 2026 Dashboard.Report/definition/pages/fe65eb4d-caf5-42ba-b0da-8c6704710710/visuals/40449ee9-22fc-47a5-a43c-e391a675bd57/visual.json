@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "40449ee9-22fc-47a5-a43c-e391a675bd57",
   "position": {
-    "x": 20,
-    "y": 440,
+    "x": 19.6846638694294,
+    "y": 475.46034269237163,
     "z": 1003,
-    "height": 270,
-    "width": 1240,
+    "height": 234.70176152011976,
+    "width": 1240.1338237740522,
     "tabOrder": 1003
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "cubs_hitters.player",
-              "nativeQueryRef": "player",
-              "active": true
+              "nativeQueryRef": "Player",
+              "active": true,
+              "displayName": "Player"
             }
           ]
         },
@@ -51,7 +52,8 @@
                 }
               },
               "queryRef": "Sum(cubs_hitters.OPS_plus)",
-              "nativeQueryRef": "OPS_plus"
+              "nativeQueryRef": "OPS +",
+              "displayName": "OPS +"
             }
           ]
         }
@@ -67,7 +69,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Hitters \u2014 OPS+ (100 = League Average)'"
+                  "Value": "'Hitters — OPS+ (100 = League Average)'"
                 }
               }
             }
