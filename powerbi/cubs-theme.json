@@ -85,6 +85,13 @@
             "color": { "solid": { "color": "#5B6472" } },
             "fontSize": 11
           }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#CC3433" } },
+            "radius": 8
+          }
         ]
       }
     },
@@ -92,9 +99,6 @@
       "*": {
         "valueAxis": [
           { "gridlineColor": { "solid": { "color": "#E6E8EE" } }, "gridlineStyle": "solid" }
-        ],
-        "dataPoint": [
-          { "defaultColor": { "solid": { "color": "#0E3386" } } }
         ]
       }
     },
@@ -117,7 +121,7 @@
         "columnHeaders": [
           {
             "fontColor": { "solid": { "color": "#FFFFFF" } },
-            "backColor": { "solid": { "color": "#0E3386" } },
+            "backColor": { "solid": { "color": "#CC3433" } },
             "fontSize": 10
           }
         ],
@@ -133,7 +137,7 @@
     "slicer": {
       "*": {
         "background": [
-          { "color": { "solid": { "color": "#EEF1FF" } }, "show": true, "transparency": 0 }
+          { "color": { "solid": { "color": "#FCEDED" } }, "show": true, "transparency": 0 }
         ]
       }
     },
