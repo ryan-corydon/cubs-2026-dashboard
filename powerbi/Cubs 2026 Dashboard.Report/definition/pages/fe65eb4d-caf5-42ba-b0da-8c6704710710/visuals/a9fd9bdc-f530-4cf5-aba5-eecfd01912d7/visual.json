@@ -3,9 +3,9 @@
   "name": "a9fd9bdc-f530-4cf5-aba5-eecfd01912d7",
   "position": {
     "x": 20,
-    "y": 130,
+    "y": 180,
     "z": 1002,
-    "height": 270,
+    "height": 250,
     "width": 1240,
     "tabOrder": 1002
   },
@@ -673,6 +673,5 @@
         "type": "Advanced"
       }
     ]
-  },
-  "isHidden": true
+  }
 }

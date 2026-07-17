@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "7b1e4c92-3f6a-4d8e-9c2b-5a1d0e8f6c4a",
   "position": {
-    "x": 350,
-    "y": 85,
+    "x": 20,
+    "y": 122,
     "z": 1005,
-    "height": 34,
-    "width": 910,
+    "height": 50,
+    "width": 1240,
     "tabOrder": 1005
   },
   "visual": {
@@ -19,7 +19,19 @@
               {
                 "textRuns": [
                   {
-                    "value": "WAR = Wins Above Replacement   •   OPS+ / ERA+ = 100 is league average, higher is better   •   FIP = ERA estimate from K/BB/HR only   •   WHIP = (Walks + Hits) / IP",
+                    "value": "OPS+ and ERA+ compare a player to the league average, scaled so 100 = average. Higher is always better for both: an OPS+ of 130 means a hitter is 30% better than average; an ERA+ of 130 means a pitcher is 30% better than average, even though a lower raw ERA is normally \"better.\"",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10px",
+                      "color": "#5b6472"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "WAR = total wins a player adds over a bench replacement.   FIP = a pitcher's ERA estimated from strikeouts, walks, and home runs only, removing defense and luck.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10px",

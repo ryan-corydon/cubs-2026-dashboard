@@ -3,9 +3,9 @@
   "name": "9833d605-570d-402a-95bf-f5447151cb23",
   "position": {
     "x": 20,
-    "y": 410,
+    "y": 440,
     "z": 1004,
-    "height": 280,
+    "height": 270,
     "width": 1240,
     "tabOrder": 1004
   },
@@ -67,7 +67,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Pitchers — ERA+ (100 = League Average)'"
+                  "Value": "'Pitchers \u2014 ERA+ (100 = League Average)'"
                 }
               }
             }
@@ -112,6 +112,5 @@
         "type": "Advanced"
       }
     ]
-  },
-  "isHidden": true
+  }
 }

@@ -3,9 +3,9 @@
   "name": "40449ee9-22fc-47a5-a43c-e391a675bd57",
   "position": {
     "x": 20,
-    "y": 410,
+    "y": 440,
     "z": 1003,
-    "height": 280,
+    "height": 270,
     "width": 1240,
     "tabOrder": 1003
   },
@@ -67,7 +67,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Hitters — OPS+ (100 = League Average)'"
+                  "Value": "'Hitters \u2014 OPS+ (100 = League Average)'"
                 }
               }
             }
