@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b3602174-293c-4a14-b8c8-a561ccdfbb11",
+  "position": {
+    "x": 956,
+    "y": 110,
+    "width": 292,
+    "height": 130,
+    "z": 1004,
+    "tabOrder": 1004
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "Cubs World Series %"
+                }
+              },
+              "queryRef": "season_odds.Cubs World Series %",
+              "nativeQueryRef": "Cubs World Series %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Win World Series'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

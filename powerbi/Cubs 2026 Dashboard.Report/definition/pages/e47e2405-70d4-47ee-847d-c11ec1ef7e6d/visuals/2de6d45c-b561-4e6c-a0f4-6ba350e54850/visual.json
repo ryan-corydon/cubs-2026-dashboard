@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "2de6d45c-b561-4e6c-a0f4-6ba350e54850",
+  "position": {
+    "x": 640,
+    "y": 260,
+    "width": 620,
+    "height": 440,
+    "z": 1006,
+    "tabOrder": 1006
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "season_odds.team_name",
+              "nativeQueryRef": "team_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "division"
+                }
+              },
+              "queryRef": "season_odds.division",
+              "nativeQueryRef": "division"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "current_wins"
+                }
+              },
+              "queryRef": "season_odds.current_wins",
+              "nativeQueryRef": "current_wins"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "division_win_pct"
+                }
+              },
+              "queryRef": "season_odds.division_win_pct",
+              "nativeQueryRef": "division_win_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "playoff_pct"
+                }
+              },
+              "queryRef": "season_odds.playoff_pct",
+              "nativeQueryRef": "playoff_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "world_series_pct"
+                }
+              },
+              "queryRef": "season_odds.world_series_pct",
+              "nativeQueryRef": "world_series_pct"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Full League Odds (all 30 teams)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,10 +1,10 @@
 table nl_central_standings
-	lineageTag: d50a7d6d-b95d-4b72-89a8-396868bead4d
+	lineageTag: 2af43324-b1ce-460f-853e-8e8f68ae6c2f
 
 	column division_rank
 		dataType: int64
 		formatString: 0
-		lineageTag: 70b745e6-1e84-45d7-af66-f31871f6517d
+		lineageTag: d6b388af-c101-49a1-8e02-43a1bbe7593b
 		summarizeBy: sum
 		sourceColumn: division_rank
 
@@ -13,7 +13,7 @@ table nl_central_standings
 	column team_id
 		dataType: int64
 		formatString: 0
-		lineageTag: e5ff8728-720a-4fb7-b440-92d0abe55094
+		lineageTag: 2475dd91-75fa-4e76-8871-2ad885a9034a
 		summarizeBy: sum
 		sourceColumn: team_id
 
@@ -21,7 +21,7 @@ table nl_central_standings
 
 	column team_name
 		dataType: string
-		lineageTag: 42f2ed1e-d384-4ba6-91d4-17b701f69ed8
+		lineageTag: 55b4db4a-27a5-4952-be49-f2c1128ce387
 		summarizeBy: none
 		sourceColumn: team_name
 
@@ -29,7 +29,7 @@ table nl_central_standings
 
 	column abbreviation
 		dataType: string
-		lineageTag: dc331286-4f45-408d-a0a7-8ec0452b432c
+		lineageTag: c3dfdcc3-81c1-4a3a-87d7-fef2c2603166
 		summarizeBy: none
 		sourceColumn: abbreviation
 
@@ -38,7 +38,7 @@ table nl_central_standings
 	column wins
 		dataType: int64
 		formatString: 0
-		lineageTag: 35d54dc3-6e36-4770-91cf-d940427cefa2
+		lineageTag: edb11f59-9b42-42b1-827b-f8b37919b69f
 		summarizeBy: sum
 		sourceColumn: wins
 
@@ -47,7 +47,7 @@ table nl_central_standings
 	column losses
 		dataType: int64
 		formatString: 0
-		lineageTag: 5a41df98-94f8-48c8-a744-80fa8b7460be
+		lineageTag: 2588ff39-fcc1-4519-9a79-e91f04ae04ce
 		summarizeBy: sum
 		sourceColumn: losses
 
@@ -55,7 +55,7 @@ table nl_central_standings
 
 	column win_pct
 		dataType: double
-		lineageTag: 2382bbc9-39c7-4b73-b337-bf39ca85636b
+		lineageTag: fbb32e3c-d870-4450-b4ba-1589c4d3bc39
 		summarizeBy: sum
 		sourceColumn: win_pct
 
@@ -63,7 +63,7 @@ table nl_central_standings
 
 	column games_back
 		dataType: double
-		lineageTag: cf7f1e2d-dad7-4750-a2ce-d2f1f23a3539
+		lineageTag: ae0878b9-6fed-4a53-9d3f-74c76e8f87b3
 		summarizeBy: sum
 		sourceColumn: games_back
 
@@ -72,7 +72,7 @@ table nl_central_standings
 	column run_differential
 		dataType: int64
 		formatString: 0
-		lineageTag: 79742862-2bf7-4c55-8bb3-6c0c77055716
+		lineageTag: f5fca4bd-0e86-4d7e-9d21-5417352b2654
 		summarizeBy: sum
 		sourceColumn: run_differential
 
@@ -80,7 +80,7 @@ table nl_central_standings
 
 	column pyth_win_pct
 		dataType: double
-		lineageTag: 485954a8-5781-4b7b-beda-85ae3ce13bbc
+		lineageTag: 630d73e2-2b2f-4184-a4fc-460c73ab300e
 		summarizeBy: sum
 		sourceColumn: pyth_win_pct
 
@@ -88,7 +88,7 @@ table nl_central_standings
 
 	column division_win_pct
 		dataType: double
-		lineageTag: 6629a989-abc1-454f-8fb0-f620f8be289c
+		lineageTag: b94cbebe-64f6-4d35-9108-a94875ab620e
 		summarizeBy: sum
 		sourceColumn: division_win_pct
 
@@ -96,7 +96,7 @@ table nl_central_standings
 
 	column playoff_pct
 		dataType: double
-		lineageTag: 0e099e0f-64cf-467c-8a6e-16e20c8e724b
+		lineageTag: 9ef716f8-3316-4c38-a47d-13fcab7db5f5
 		summarizeBy: sum
 		sourceColumn: playoff_pct
 
@@ -104,7 +104,7 @@ table nl_central_standings
 
 	column world_series_pct
 		dataType: double
-		lineageTag: 55f8f550-7601-4a5c-b249-a7887da515ad
+		lineageTag: a3101384-de13-48e9-8792-6d60aa9ec279
 		summarizeBy: sum
 		sourceColumn: world_series_pct
 
@@ -121,4 +121,3 @@ table nl_central_standings
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

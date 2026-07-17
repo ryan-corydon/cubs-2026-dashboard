@@ -1,0 +1,207 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "6b3e93b9-eea8-4d22-b529-49400f4669ea",
+  "position": {
+    "x": 20,
+    "y": 100,
+    "width": 1240,
+    "height": 290,
+    "z": 1001,
+    "tabOrder": 1001
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "player"
+                }
+              },
+              "queryRef": "cubs_hitters.player",
+              "nativeQueryRef": "player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "position"
+                }
+              },
+              "queryRef": "cubs_hitters.position",
+              "nativeQueryRef": "position"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "G"
+                }
+              },
+              "queryRef": "cubs_hitters.G",
+              "nativeQueryRef": "G"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "PA"
+                }
+              },
+              "queryRef": "cubs_hitters.PA",
+              "nativeQueryRef": "PA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "HR"
+                }
+              },
+              "queryRef": "cubs_hitters.HR",
+              "nativeQueryRef": "HR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "RBI"
+                }
+              },
+              "queryRef": "cubs_hitters.RBI",
+              "nativeQueryRef": "RBI"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "AVG"
+                }
+              },
+              "queryRef": "cubs_hitters.AVG",
+              "nativeQueryRef": "AVG"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "OBP"
+                }
+              },
+              "queryRef": "cubs_hitters.OBP",
+              "nativeQueryRef": "OBP"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "SLG"
+                }
+              },
+              "queryRef": "cubs_hitters.SLG",
+              "nativeQueryRef": "SLG"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "OPS"
+                }
+              },
+              "queryRef": "cubs_hitters.OPS",
+              "nativeQueryRef": "OPS"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "OPS_plus"
+                }
+              },
+              "queryRef": "cubs_hitters.OPS_plus",
+              "nativeQueryRef": "OPS_plus"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "WAR"
+                }
+              },
+              "queryRef": "cubs_hitters.WAR",
+              "nativeQueryRef": "WAR"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hitters'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

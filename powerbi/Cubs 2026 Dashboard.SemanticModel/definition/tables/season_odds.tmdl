@@ -1,26 +1,10 @@
 table season_odds
-	lineageTag: 7548b8e0-5c14-4d6a-a927-5a4c915b0291
-
-	measure 'Cubs World Series %' = CALCULATE(MAX(season_odds[world_series_pct]), season_odds[team_id] = 112)
-		formatString: 0.0%
-		lineageTag: 24effe51-a5a2-44f2-a703-5a1983194456
-
-	measure 'Cubs Division %' = CALCULATE(MAX(season_odds[division_win_pct]), season_odds[team_id] = 112)
-		formatString: 0.0%
-		lineageTag: f054ded0-31f9-40ad-8822-932bf5569c1b
-
-	measure 'Cubs Playoff %' = CALCULATE(MAX(season_odds[playoff_pct]), season_odds[team_id] = 112)
-		formatString: 0.0%
-		lineageTag: 641f6cde-39d6-4ce1-a3af-2a2aa8e37eef
-
-	measure 'Cubs Avg Projected Wins' = CALCULATE(MAX(season_odds[avg_projected_wins]), season_odds[team_id] = 112)
-		formatString: 0.0
-		lineageTag: d10d8a6d-28a6-4981-b599-d122c87b341f
+	lineageTag: 5897a97e-d02e-4ddf-a6d3-9e0dadf88860
 
 	column team_id
 		dataType: int64
 		formatString: 0
-		lineageTag: c03c3e1d-cec7-4d5c-a7f9-2e84467cf9ff
+		lineageTag: 55d7e7db-56a7-4921-b535-951fbdde8b74
 		summarizeBy: sum
 		sourceColumn: team_id
 
@@ -28,7 +12,7 @@ table season_odds
 
 	column team_name
 		dataType: string
-		lineageTag: 7d7c72a4-5e34-4ee7-812e-e033538511bc
+		lineageTag: b641f9ec-a9d1-42c8-ae30-df7592011438
 		summarizeBy: none
 		sourceColumn: team_name
 
@@ -36,7 +20,7 @@ table season_odds
 
 	column abbreviation
 		dataType: string
-		lineageTag: 8e1062af-e95a-4607-90ab-01d874adf175
+		lineageTag: 2951377b-9437-492e-b633-6aebd0cd72d9
 		summarizeBy: none
 		sourceColumn: abbreviation
 
@@ -44,7 +28,7 @@ table season_odds
 
 	column division
 		dataType: string
-		lineageTag: 19273f3d-d336-481c-b074-82e0de50bde6
+		lineageTag: 9d89400c-c80d-498e-bc52-7aa436dfda08
 		summarizeBy: none
 		sourceColumn: division
 
@@ -52,7 +36,7 @@ table season_odds
 
 	column league
 		dataType: string
-		lineageTag: 6a07773e-b583-4ce8-ab4f-6e9ec9ccaa25
+		lineageTag: 2c37ddee-29f3-4345-8616-c94836954250
 		summarizeBy: none
 		sourceColumn: league
 
@@ -61,7 +45,7 @@ table season_odds
 	column current_wins
 		dataType: int64
 		formatString: 0
-		lineageTag: 8d2e51bf-9397-40fe-8e1f-53a18728da2d
+		lineageTag: ed72ff35-5479-4443-a5c0-ac5e05d9e03a
 		summarizeBy: sum
 		sourceColumn: current_wins
 
@@ -69,7 +53,7 @@ table season_odds
 
 	column strength
 		dataType: double
-		lineageTag: 62a5b9eb-ac88-4045-9c80-5d3cadf4cfa8
+		lineageTag: 60e20538-9324-4e0c-b38f-1bbcfdf5fba3
 		summarizeBy: sum
 		sourceColumn: strength
 
@@ -77,7 +61,7 @@ table season_odds
 
 	column avg_projected_wins
 		dataType: double
-		lineageTag: 083ea242-fc00-4313-9fe9-8273921ce39c
+		lineageTag: 599a546f-b5d0-43bd-bab9-0a8adf38743c
 		summarizeBy: sum
 		sourceColumn: avg_projected_wins
 
@@ -85,7 +69,7 @@ table season_odds
 
 	column division_win_pct
 		dataType: double
-		lineageTag: bcd9d55b-4236-49f4-9279-0507d93f50f2
+		lineageTag: 55b79135-e3d5-4f48-a3fe-e5317f095ed7
 		summarizeBy: sum
 		sourceColumn: division_win_pct
 
@@ -93,7 +77,7 @@ table season_odds
 
 	column playoff_pct
 		dataType: double
-		lineageTag: dfc73ba7-979b-4f1e-aa69-de2eea1fea0e
+		lineageTag: 4e145c76-ac57-478b-b994-6756dfc6668d
 		summarizeBy: sum
 		sourceColumn: playoff_pct
 
@@ -101,7 +85,7 @@ table season_odds
 
 	column league_champ_pct
 		dataType: double
-		lineageTag: 6c5e9d8a-d72e-4e26-b0f2-ad7541c266ee
+		lineageTag: f5be60b0-50e5-45d1-8547-852a580de17c
 		summarizeBy: sum
 		sourceColumn: league_champ_pct
 
@@ -109,11 +93,27 @@ table season_odds
 
 	column world_series_pct
 		dataType: double
-		lineageTag: ff9f9672-413a-4125-b8f4-ff481b9d280a
+		lineageTag: 447bb443-4ef4-4aca-82d0-7fd67681cb28
 		summarizeBy: sum
 		sourceColumn: world_series_pct
 
 		annotation SummarizationSetBy = Automatic
+
+	measure 'Cubs World Series %' = CALCULATE(MAX(season_odds[world_series_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 6c36250e-56c1-4278-9200-356928cc7162
+
+	measure 'Cubs Division %' = CALCULATE(MAX(season_odds[division_win_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 25b771a7-b4ee-48f2-a1a9-05bb1afc1b92
+
+	measure 'Cubs Playoff %' = CALCULATE(MAX(season_odds[playoff_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 5f719c13-9e7c-4ece-948d-80b4ebf055c6
+
+	measure 'Cubs Avg Projected Wins' = CALCULATE(MAX(season_odds[avg_projected_wins]), season_odds[team_id] = 112)
+		formatString: 0.0
+		lineageTag: cf8281de-1d26-4adc-84a6-e8fdcde36cec
 
 	partition season_odds = m
 		mode: import
@@ -126,4 +126,3 @@ table season_odds
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

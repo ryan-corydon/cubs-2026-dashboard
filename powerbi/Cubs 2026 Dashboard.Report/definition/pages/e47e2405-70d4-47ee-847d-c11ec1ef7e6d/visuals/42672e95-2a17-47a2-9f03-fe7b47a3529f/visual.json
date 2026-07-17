@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "42672e95-2a17-47a2-9f03-fe7b47a3529f",
+  "position": {
+    "x": 20,
+    "y": 260,
+    "width": 600,
+    "height": 440,
+    "z": 1005,
+    "tabOrder": 1005
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_odds_funnel"
+                    }
+                  },
+                  "Property": "stage"
+                }
+              },
+              "queryRef": "cubs_odds_funnel.stage",
+              "nativeQueryRef": "stage"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_odds_funnel"
+                    }
+                  },
+                  "Property": "probability"
+                }
+              },
+              "queryRef": "cubs_odds_funnel.probability",
+              "nativeQueryRef": "probability"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cubs' Path to the World Series'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "e47e2405-70d4-47ee-847d-c11ec1ef7e6d",
+  "displayName": "Odds Tracker",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

@@ -33,6 +33,7 @@ TABLES = [
     "division_rankings",
     "season_odds",
     "nl_central_standings",
+    "cubs_odds_funnel",
     "cubs_hitters",
     "cubs_pitchers",
     "metadata",

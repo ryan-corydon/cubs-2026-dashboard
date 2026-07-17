@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "5d17388c-21aa-45c3-8b04-abc5d3689626",
+  "position": {
+    "x": 332,
+    "y": 110,
+    "width": 292,
+    "height": 130,
+    "z": 1002,
+    "tabOrder": 1002
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "Cubs Division %"
+                }
+              },
+              "queryRef": "season_odds.Cubs Division %",
+              "nativeQueryRef": "Cubs Division %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Win NL Central'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

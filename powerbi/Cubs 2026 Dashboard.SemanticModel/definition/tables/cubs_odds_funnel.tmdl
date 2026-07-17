@@ -1,0 +1,30 @@
+table cubs_odds_funnel
+	lineageTag: e68e11dd-1edf-4d65-a8b2-c23b6f35039e
+
+	column stage
+		dataType: string
+		lineageTag: 796bfdac-7a36-488f-b082-a4bc93b01a29
+		summarizeBy: none
+		sourceColumn: stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column probability
+		dataType: double
+		lineageTag: fd1ca991-8a3f-46aa-8a6f-8d96f52ce7dc
+		summarizeBy: sum
+		sourceColumn: probability
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cubs_odds_funnel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\cubs_odds_funnel.csv"),[Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"stage", type text}, {"probability", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

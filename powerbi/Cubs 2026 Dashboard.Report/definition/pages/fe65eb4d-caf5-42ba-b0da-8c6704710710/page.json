@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "fe65eb4d-caf5-42ba-b0da-8c6704710710",
+  "displayName": "Player Ratings",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

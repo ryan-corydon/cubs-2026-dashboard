@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "4b7d6153-feec-4735-a24a-adb114f8e482",
+  "position": {
+    "x": 20,
+    "y": 110,
+    "width": 292,
+    "height": 130,
+    "z": 1001,
+    "tabOrder": 1001
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "division_rankings"
+                    }
+                  },
+                  "Property": "Cubs Division Rank"
+                }
+              },
+              "queryRef": "division_rankings.Cubs Division Rank",
+              "nativeQueryRef": "Cubs Division Rank"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'NL Central Rank'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
