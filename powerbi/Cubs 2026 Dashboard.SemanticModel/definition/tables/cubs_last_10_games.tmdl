@@ -1,9 +1,9 @@
 table cubs_last_10_games
-	lineageTag: 4d94d67e-19e4-4022-b1e4-86ab44e6c007
+	lineageTag: 4d12521d-8290-40dc-bf48-be8ac575e42d
 
 	column date
 		dataType: string
-		lineageTag: 049a92bf-0157-4984-897f-e132467d3df1
+		lineageTag: 7b6fccd9-2309-481c-9b9c-a83e641a72f8
 		summarizeBy: none
 		sourceColumn: date
 
@@ -11,7 +11,7 @@ table cubs_last_10_games
 
 	column opponent
 		dataType: string
-		lineageTag: ae7b0969-499a-4718-920d-b7e568d8b0bb
+		lineageTag: 4cc01207-95d1-48c0-9708-4aeab3bfc3ef
 		summarizeBy: none
 		sourceColumn: opponent
 
@@ -19,7 +19,7 @@ table cubs_last_10_games
 
 	column home_away
 		dataType: string
-		lineageTag: d235e2c1-7697-418f-83c4-5975cb77ebf5
+		lineageTag: c47732e2-4a24-4d27-aaf5-bb71f5bb39d7
 		summarizeBy: none
 		sourceColumn: home_away
 
@@ -27,7 +27,7 @@ table cubs_last_10_games
 
 	column result
 		dataType: string
-		lineageTag: bdc5040b-7680-4db4-b011-9d5073c3a0de
+		lineageTag: 0eea446e-1056-4cdb-a01a-b04e20d2a878
 		summarizeBy: none
 		sourceColumn: result
 
@@ -35,7 +35,7 @@ table cubs_last_10_games
 
 	column score
 		dataType: string
-		lineageTag: ba282ad7-2a50-4cee-aa20-a54a7d388fc8
+		lineageTag: 968306f7-98f8-4245-961d-d850ba7638bd
 		summarizeBy: none
 		sourceColumn: score
 
@@ -52,4 +52,3 @@ table cubs_last_10_games
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

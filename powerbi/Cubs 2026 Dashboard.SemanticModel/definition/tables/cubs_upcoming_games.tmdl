@@ -1,9 +1,9 @@
 table cubs_upcoming_games
-	lineageTag: 6d6e96d8-98e2-46ce-b160-0a328d9b8ff9
+	lineageTag: 6194645d-26c2-4b08-8b46-2c46015625c0
 
 	column date
 		dataType: string
-		lineageTag: 74f86ae6-11dd-457f-b39e-93f80451ef2f
+		lineageTag: 61b10ccf-d8af-4735-a397-331d09c9a3aa
 		summarizeBy: none
 		sourceColumn: date
 
@@ -11,7 +11,7 @@ table cubs_upcoming_games
 
 	column opponent
 		dataType: string
-		lineageTag: 3cd65027-96bf-4a00-ad2b-87295b2b25d4
+		lineageTag: a211d51d-461e-44bd-82ae-c13e842120e8
 		summarizeBy: none
 		sourceColumn: opponent
 
@@ -19,7 +19,7 @@ table cubs_upcoming_games
 
 	column home_away
 		dataType: string
-		lineageTag: 27a6fc79-9f52-4794-a94c-485b51770613
+		lineageTag: f74f4d37-0195-4bd2-a4df-4bd3b314d3b0
 		summarizeBy: none
 		sourceColumn: home_away
 
@@ -28,7 +28,7 @@ table cubs_upcoming_games
 	column cubs_win_probability
 		dataType: double
 		formatString: 0.0%
-		lineageTag: 8c3a4104-6600-49b8-be4d-7a0c4e3215c6
+		lineageTag: 60ba907d-b270-4780-af28-e7de6886203f
 		summarizeBy: sum
 		sourceColumn: cubs_win_probability
 
@@ -45,4 +45,3 @@ table cubs_upcoming_games
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

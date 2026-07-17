@@ -37,6 +37,7 @@ TABLES = [
     "cubs_odds_funnel",
     "cubs_upcoming_games",
     "cubs_last_10_games",
+    "cubs_best_of",
     "cubs_hitters",
     "cubs_pitchers",
     "metadata",
@@ -61,6 +62,11 @@ MEASURES = {
             '& "-" & CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)',
             None,
         ),
+    ],
+    "cubs_best_of": [
+        ("Best Batter", 'CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Batter")', None),
+        ("Best Pitcher", 'CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Pitcher")', None),
+        ("Best Fielder", 'CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Fielder")', None),
     ],
 }
 

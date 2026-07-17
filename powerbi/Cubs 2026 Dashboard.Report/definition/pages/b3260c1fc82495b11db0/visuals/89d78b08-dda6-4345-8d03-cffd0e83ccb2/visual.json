@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "89d78b08-dda6-4345-8d03-cffd0e83ccb2",
+  "position": {
+    "x": 820,
+    "y": 510,
+    "width": 380,
+    "height": 160,
+    "z": 1012,
+    "tabOrder": 1012
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_best_of"
+                    }
+                  },
+                  "Property": "Best Fielder"
+                }
+              },
+              "queryRef": "cubs_best_of.Best Fielder",
+              "nativeQueryRef": "Best Fielder",
+              "displayName": "Best Fielder"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Best Fielder'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

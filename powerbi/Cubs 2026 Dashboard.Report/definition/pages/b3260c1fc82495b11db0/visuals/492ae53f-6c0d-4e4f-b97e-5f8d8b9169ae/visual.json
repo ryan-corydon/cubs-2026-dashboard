@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "492ae53f-6c0d-4e4f-b97e-5f8d8b9169ae",
+  "position": {
+    "x": 20,
+    "y": 510,
+    "width": 380,
+    "height": 160,
+    "z": 1010,
+    "tabOrder": 1010
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_best_of"
+                    }
+                  },
+                  "Property": "Best Batter"
+                }
+              },
+              "queryRef": "cubs_best_of.Best Batter",
+              "nativeQueryRef": "Best Batter",
+              "displayName": "Best Batter"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Best Batter'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

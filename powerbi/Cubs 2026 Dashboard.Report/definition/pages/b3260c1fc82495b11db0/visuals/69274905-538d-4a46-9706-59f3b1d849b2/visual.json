@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "69274905-538d-4a46-9706-59f3b1d849b2",
+  "position": {
+    "x": 420,
+    "y": 510,
+    "width": 380,
+    "height": 160,
+    "z": 1011,
+    "tabOrder": 1011
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_best_of"
+                    }
+                  },
+                  "Property": "Best Pitcher"
+                }
+              },
+              "queryRef": "cubs_best_of.Best Pitcher",
+              "nativeQueryRef": "Best Pitcher",
+              "displayName": "Best Pitcher"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Best Pitcher'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

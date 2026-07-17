@@ -1,0 +1,55 @@
+table cubs_best_of
+	lineageTag: ca1be358-a8c2-4c0c-9d56-1d474d04af45
+
+	column category
+		dataType: string
+		lineageTag: 2d361fab-fd90-451e-883a-4f2771b3c8e9
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column player
+		dataType: string
+		lineageTag: 14e06563-797a-4b44-9942-827e34f9250e
+		summarizeBy: none
+		sourceColumn: player
+
+		annotation SummarizationSetBy = Automatic
+
+	column stat_value
+		dataType: string
+		lineageTag: 09a4c1cf-37fa-4f24-9f7d-258d792ed4a3
+		summarizeBy: none
+		sourceColumn: stat_value
+
+		annotation SummarizationSetBy = Automatic
+
+	column display_text
+		dataType: string
+		lineageTag: 1913a5c9-d034-42a8-824d-23304d12ae8a
+		summarizeBy: none
+		sourceColumn: display_text
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Best Batter' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Batter")
+		lineageTag: f6d376a7-2d9f-4584-94ad-7f5c5bfc80cc
+
+	measure 'Best Pitcher' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Pitcher")
+		lineageTag: d895f436-294a-403e-bb03-cf77ffc387d0
+
+	measure 'Best Fielder' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Fielder")
+		lineageTag: 02fb44c8-240c-4a39-a79e-25481bca0d50
+
+	partition cubs_best_of = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\cubs_best_of.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"category", type text}, {"player", type text}, {"stat_value", type text}, {"display_text", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
