@@ -10,5 +10,15 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
+annotation PBI_QueryOrder = ["cubs_hitters","cubs_pitchers","division_rankings","metadata","nl_central_standings","season_odds","team_standings"]
+
+ref table cubs_hitters
+ref table cubs_pitchers
+ref table division_rankings
+ref table metadata
+ref table nl_central_standings
+ref table season_odds
+ref table team_standings
+
 ref cultureInfo en-US
 

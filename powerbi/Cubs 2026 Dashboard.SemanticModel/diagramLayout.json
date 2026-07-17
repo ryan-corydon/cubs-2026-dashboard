@@ -7,7 +7,99 @@
         "x": 0,
         "y": 0
       },
-      "nodes": [],
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "cubs_hitters",
+          "nodeLineageTag": "51f64ae4-0a7b-42a2-9803-149183a960d3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 284,
+            "y": 0
+          },
+          "nodeIndex": "cubs_pitchers",
+          "nodeLineageTag": "a5f8e392-25da-4b74-b931-62b85da6d0c7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 568,
+            "y": 0
+          },
+          "nodeIndex": "division_rankings",
+          "nodeLineageTag": "c9ad3bd5-6863-4b4e-afcf-82f7dd19f366",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852,
+            "y": 98
+          },
+          "nodeIndex": "metadata",
+          "nodeLineageTag": "6d766d78-2885-4956-aedc-299e3d26231d",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 0
+          },
+          "nodeIndex": "nl_central_standings",
+          "nodeLineageTag": "d50a7d6d-b95d-4b72-89a8-396868bead4d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1420,
+            "y": 0
+          },
+          "nodeIndex": "season_odds",
+          "nodeLineageTag": "7548b8e0-5c14-4d6a-a927-5a4c915b0291",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1704,
+            "y": 0
+          },
+          "nodeIndex": "team_standings",
+          "nodeLineageTag": "ec9b1db4-4f3e-4674-86df-57f00475afa2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
       "name": "All tables",
       "zoomValue": 100,
       "pinKeyFieldsToTop": false,

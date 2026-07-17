@@ -4,13 +4,13 @@
   "position": {
     "x": 640,
     "y": 250,
-    "width": 620,
-    "height": 450,
     "z": 1009,
+    "height": 450,
+    "width": 620,
     "tabOrder": 1009
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "query": {
       "queryState": {
         "Category": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "nl_central_standings.team_name",
-              "nativeQueryRef": "team_name"
+              "nativeQueryRef": "team_name",
+              "active": true
             }
           ]
         },
@@ -35,23 +36,50 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "nl_central_standings"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "nl_central_standings"
+                        }
+                      },
+                      "Property": "world_series_pct"
                     }
                   },
-                  "Property": "world_series_pct"
+                  "Function": 0
                 }
               },
-              "queryRef": "nl_central_standings.world_series_pct",
+              "queryRef": "Sum(nl_central_standings.world_series_pct)",
               "nativeQueryRef": "world_series_pct"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "nl_central_standings"
+                      }
+                    },
+                    "Property": "world_series_pct"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
       }
     },
-    "objects": {},
     "visualContainerObjects": {
       "title": [
         {
@@ -59,7 +87,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'World Series Odds \u2014 NL Central'"
+                  "Value": "'World Series Odds — NL Central'"
                 }
               }
             }
@@ -67,5 +95,42 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "55b65bd0ca9901794244",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "nl_central_standings"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4454f46a53da9fa59269",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "nl_central_standings"
+                  }
+                },
+                "Property": "world_series_pct"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

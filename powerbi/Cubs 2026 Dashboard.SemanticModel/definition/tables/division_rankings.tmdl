@@ -1,6 +1,25 @@
 table division_rankings
 	lineageTag: c9ad3bd5-6863-4b4e-afcf-82f7dd19f366
 
+	measure 'Cubs Wins' = CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112)
+		formatString: 0
+		lineageTag: 09d0d05e-da8c-42ab-af8b-c22221b3c744
+
+	measure 'Cubs Losses' = CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
+		formatString: 0
+		lineageTag: c4c8d18b-50b5-460d-bb82-6f4660aadcde
+
+	measure 'Cubs Games Back' = CALCULATE(MAX(division_rankings[games_back]), division_rankings[team_id] = 112)
+		formatString: 0.0
+		lineageTag: 3ea78269-a3f8-4795-a6d6-f6e3793d3679
+
+	measure 'Cubs Division Rank' = CALCULATE(MAX(division_rankings[division_rank]), division_rankings[team_id] = 112)
+		formatString: 0
+		lineageTag: cb9049a0-870f-4bc4-b211-306f0515b26d
+
+	measure 'Cubs Record' = "" & CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112) & "-" & CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
+		lineageTag: a35ff220-6b4d-4a8a-9d0b-3718682164f4
+
 	column team_id
 		dataType: int64
 		formatString: 0
@@ -102,25 +121,6 @@ table division_rankings
 
 		annotation SummarizationSetBy = Automatic
 
-	measure 'Cubs Wins' = CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112)
-		formatString: 0
-		lineageTag: 09d0d05e-da8c-42ab-af8b-c22221b3c744
-
-	measure 'Cubs Losses' = CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
-		formatString: 0
-		lineageTag: c4c8d18b-50b5-460d-bb82-6f4660aadcde
-
-	measure 'Cubs Games Back' = CALCULATE(MAX(division_rankings[games_back]), division_rankings[team_id] = 112)
-		formatString: 0.0
-		lineageTag: 3ea78269-a3f8-4795-a6d6-f6e3793d3679
-
-	measure 'Cubs Division Rank' = CALCULATE(MAX(division_rankings[division_rank]), division_rankings[team_id] = 112)
-		formatString: 0
-		lineageTag: cb9049a0-870f-4bc4-b211-306f0515b26d
-
-	measure 'Cubs Record' = "" & CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112) & "-" & CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
-		lineageTag: a35ff220-6b4d-4a8a-9d0b-3718682164f4
-
 	partition division_rankings = m
 		mode: import
 		source =
@@ -132,3 +132,4 @@ table division_rankings
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

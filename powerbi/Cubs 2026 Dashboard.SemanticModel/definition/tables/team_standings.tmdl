@@ -123,3 +123,4 @@ table team_standings
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+
