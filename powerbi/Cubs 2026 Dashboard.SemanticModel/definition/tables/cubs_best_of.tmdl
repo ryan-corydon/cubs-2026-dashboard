@@ -1,6 +1,15 @@
 table cubs_best_of
 	lineageTag: ca1be358-a8c2-4c0c-9d56-1d474d04af45
 
+	measure 'Best Batter' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Batter")
+		lineageTag: f6d376a7-2d9f-4584-94ad-7f5c5bfc80cc
+
+	measure 'Best Pitcher' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Pitcher")
+		lineageTag: d895f436-294a-403e-bb03-cf77ffc387d0
+
+	measure 'Best Fielder' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Fielder")
+		lineageTag: 02fb44c8-240c-4a39-a79e-25481bca0d50
+
 	column category
 		dataType: string
 		lineageTag: 2d361fab-fd90-451e-883a-4f2771b3c8e9
@@ -33,15 +42,6 @@ table cubs_best_of
 
 		annotation SummarizationSetBy = Automatic
 
-	measure 'Best Batter' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Batter")
-		lineageTag: f6d376a7-2d9f-4584-94ad-7f5c5bfc80cc
-
-	measure 'Best Pitcher' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Pitcher")
-		lineageTag: d895f436-294a-403e-bb03-cf77ffc387d0
-
-	measure 'Best Fielder' = CALCULATE(MAX(cubs_best_of[display_text]), cubs_best_of[category] = "Best Fielder")
-		lineageTag: 02fb44c8-240c-4a39-a79e-25481bca0d50
-
 	partition cubs_best_of = m
 		mode: import
 		source =
@@ -53,3 +53,4 @@ table cubs_best_of
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

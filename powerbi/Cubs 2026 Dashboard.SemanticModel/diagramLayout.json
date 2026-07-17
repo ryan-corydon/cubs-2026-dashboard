@@ -137,6 +137,19 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2840,
+            "y": 26
+          },
+          "nodeIndex": "cubs_best_of",
+          "nodeLineageTag": "ca1be358-a8c2-4c0c-9d56-1d474d04af45",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",

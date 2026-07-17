@@ -7801,6 +7801,69 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "cubs_best_of.best_batter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "Best Batter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Best Batter": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.best_pitcher": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "Best Pitcher"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Best Pitcher": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.best_fielder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "Best Fielder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Best Fielder": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {

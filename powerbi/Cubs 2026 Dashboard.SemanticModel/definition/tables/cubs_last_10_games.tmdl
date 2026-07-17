@@ -52,3 +52,4 @@ table cubs_last_10_games
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

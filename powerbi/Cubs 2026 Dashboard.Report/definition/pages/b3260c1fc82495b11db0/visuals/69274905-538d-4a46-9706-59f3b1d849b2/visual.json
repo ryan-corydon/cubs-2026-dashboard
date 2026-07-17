@@ -4,9 +4,9 @@
   "position": {
     "x": 420,
     "y": 510,
-    "width": 380,
-    "height": 160,
     "z": 1011,
+    "height": 160,
+    "width": 380,
     "tabOrder": 1011
   },
   "visual": {
@@ -34,7 +34,21 @@
         }
       }
     },
-    "objects": {},
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -50,5 +64,23 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6662731f225d99e15b84",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_best_of"
+              }
+            },
+            "Property": "Best Pitcher"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -4,9 +4,9 @@
   "position": {
     "x": 820,
     "y": 510,
-    "width": 380,
-    "height": 160,
     "z": 1012,
+    "height": 160,
+    "width": 380,
     "tabOrder": 1012
   },
   "visual": {
@@ -34,7 +34,21 @@
         }
       }
     },
-    "objects": {},
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -50,5 +64,23 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4029d2b19240612f1ead",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_best_of"
+              }
+            },
+            "Property": "Best Fielder"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

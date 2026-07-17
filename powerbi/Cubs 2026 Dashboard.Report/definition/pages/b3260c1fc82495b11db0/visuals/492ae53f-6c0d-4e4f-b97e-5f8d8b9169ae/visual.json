@@ -4,9 +4,9 @@
   "position": {
     "x": 20,
     "y": 510,
-    "width": 380,
-    "height": 160,
     "z": 1010,
+    "height": 160,
+    "width": 380,
     "tabOrder": 1010
   },
   "visual": {
@@ -34,7 +34,21 @@
         }
       }
     },
-    "objects": {},
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -50,5 +64,23 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ad444ad64e80cfb8c4a5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_best_of"
+              }
+            },
+            "Property": "Best Batter"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -112,3 +112,4 @@ table cubs_hitters
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

@@ -10,7 +10,7 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["cubs_hitters","cubs_pitchers","division_rankings","metadata","nl_central_standings","season_odds","team_standings","cubs_odds_funnel","cubs_last_10_games","cubs_upcoming_games"]
+annotation PBI_QueryOrder = ["cubs_hitters","cubs_pitchers","division_rankings","metadata","nl_central_standings","season_odds","team_standings","cubs_odds_funnel","cubs_last_10_games","cubs_upcoming_games","cubs_best_of"]
 
 ref table cubs_hitters
 ref table cubs_pitchers
@@ -22,6 +22,7 @@ ref table team_standings
 ref table cubs_odds_funnel
 ref table cubs_last_10_games
 ref table cubs_upcoming_games
+ref table cubs_best_of
 
 ref cultureInfo en-US
 
