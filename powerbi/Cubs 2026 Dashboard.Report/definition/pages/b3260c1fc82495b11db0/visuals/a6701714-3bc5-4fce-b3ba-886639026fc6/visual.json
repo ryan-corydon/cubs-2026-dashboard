@@ -20,112 +20,56 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "nl_central_standings"
+                      "Entity": "cubs_upcoming_games"
                     }
                   },
-                  "Property": "division_rank"
+                  "Property": "date"
                 }
               },
-              "queryRef": "nl_central_standings.division_rank",
-              "nativeQueryRef": "division_rank"
+              "queryRef": "cubs_upcoming_games.date",
+              "nativeQueryRef": "date"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "nl_central_standings"
+                      "Entity": "cubs_upcoming_games"
                     }
                   },
-                  "Property": "team_name"
+                  "Property": "opponent"
                 }
               },
-              "queryRef": "nl_central_standings.team_name",
-              "nativeQueryRef": "team_name"
+              "queryRef": "cubs_upcoming_games.opponent",
+              "nativeQueryRef": "opponent"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "nl_central_standings"
+                      "Entity": "cubs_upcoming_games"
                     }
                   },
-                  "Property": "wins"
+                  "Property": "home_away"
                 }
               },
-              "queryRef": "nl_central_standings.wins",
-              "nativeQueryRef": "wins"
+              "queryRef": "cubs_upcoming_games.home_away",
+              "nativeQueryRef": "home_away"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "nl_central_standings"
+                      "Entity": "cubs_upcoming_games"
                     }
                   },
-                  "Property": "losses"
+                  "Property": "cubs_win_probability"
                 }
               },
-              "queryRef": "nl_central_standings.losses",
-              "nativeQueryRef": "losses"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "nl_central_standings"
-                    }
-                  },
-                  "Property": "win_pct"
-                }
-              },
-              "queryRef": "nl_central_standings.win_pct",
-              "nativeQueryRef": "win_pct"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "nl_central_standings"
-                    }
-                  },
-                  "Property": "games_back"
-                }
-              },
-              "queryRef": "nl_central_standings.games_back",
-              "nativeQueryRef": "games_back"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "nl_central_standings"
-                    }
-                  },
-                  "Property": "run_differential"
-                }
-              },
-              "queryRef": "nl_central_standings.run_differential",
-              "nativeQueryRef": "run_differential"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "nl_central_standings"
-                    }
-                  },
-                  "Property": "pyth_win_pct"
-                }
-              },
-              "queryRef": "nl_central_standings.pyth_win_pct",
-              "nativeQueryRef": "pyth_win_pct"
+              "queryRef": "cubs_upcoming_games.cubs_win_probability",
+              "nativeQueryRef": "cubs_win_probability"
             }
           ]
         }
@@ -138,7 +82,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'NL Central Standings'"
+                  "Value": "'Cubs — Next 10 Games'"
                 }
               }
             }

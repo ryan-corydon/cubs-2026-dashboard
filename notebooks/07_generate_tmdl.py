@@ -20,11 +20,12 @@ def guid():
     return str(uuid.uuid4())
 
 
-def dtype_map(pandas_dtype):
+def dtype_map(pandas_dtype, col_name=""):
     if pandas_dtype == "int64":
         return "int64", "Int64.Type", "sum", "0"
     if pandas_dtype == "float64":
-        return "double", "type number", "sum", None
+        is_pct = "pct" in col_name.lower() or "probability" in col_name.lower()
+        return "double", "type number", "sum", ("0.0%" if is_pct else None)
     return "string", "type text", "none", None
 
 
@@ -34,6 +35,7 @@ TABLES = [
     "season_odds",
     "nl_central_standings",
     "cubs_odds_funnel",
+    "cubs_upcoming_games",
     "cubs_hitters",
     "cubs_pitchers",
     "metadata",
@@ -70,7 +72,7 @@ for table_name in TABLES:
 
     col_type_exprs = []
     for col in df.columns:
-        tmdl_type, m_type, summarize_by, format_string = dtype_map(str(df[col].dtype))
+        tmdl_type, m_type, summarize_by, format_string = dtype_map(str(df[col].dtype), col)
         safe_col = f"'{col}'" if any(c in col for c in "+ ") else col
         lines.append(f"\tcolumn {safe_col}")
         lines.append(f"\t\tdataType: {tmdl_type}")

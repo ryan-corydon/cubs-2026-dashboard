@@ -1,10 +1,10 @@
 table team_standings
-	lineageTag: a8b66fd0-9f12-4874-9f38-41910c54c4cd
+	lineageTag: deeed28b-fb55-4524-9133-f3567fc0a6ff
 
 	column team_id
 		dataType: int64
 		formatString: 0
-		lineageTag: 47402077-5d12-43b4-9bb8-35c4e0f5381d
+		lineageTag: bb731f75-9348-4a51-a65a-1a510ee899b4
 		summarizeBy: sum
 		sourceColumn: team_id
 
@@ -12,7 +12,7 @@ table team_standings
 
 	column team_name
 		dataType: string
-		lineageTag: 9006e0e2-ec05-43f6-907f-cb5e9497d310
+		lineageTag: 2f7e2e1d-c039-4156-9819-5c0e6ba1ba3e
 		summarizeBy: none
 		sourceColumn: team_name
 
@@ -20,7 +20,7 @@ table team_standings
 
 	column abbreviation
 		dataType: string
-		lineageTag: 77cb9f0c-e3a5-4ad3-b747-07d723dff4d0
+		lineageTag: 331e0ed6-e357-4a51-827a-c2dc8c1b4be3
 		summarizeBy: none
 		sourceColumn: abbreviation
 
@@ -28,7 +28,7 @@ table team_standings
 
 	column division
 		dataType: string
-		lineageTag: cbb94a10-5c26-48f0-9946-dc756fd608e1
+		lineageTag: 99c9c2f8-766c-4c76-a4a1-6028991bf069
 		summarizeBy: none
 		sourceColumn: division
 
@@ -36,7 +36,7 @@ table team_standings
 
 	column league
 		dataType: string
-		lineageTag: 8f008243-fb19-41a9-a6e7-4f0c5a2d853d
+		lineageTag: d842b7f0-5e6b-4abf-99b0-c78d12086eef
 		summarizeBy: none
 		sourceColumn: league
 
@@ -45,7 +45,7 @@ table team_standings
 	column wins
 		dataType: int64
 		formatString: 0
-		lineageTag: f79038e4-9e2f-423f-9358-531641552f81
+		lineageTag: 40cc048b-4f30-4961-a05d-edf9340fa603
 		summarizeBy: sum
 		sourceColumn: wins
 
@@ -54,7 +54,7 @@ table team_standings
 	column losses
 		dataType: int64
 		formatString: 0
-		lineageTag: 0826758d-2b01-446e-a17c-fc961ebf8f74
+		lineageTag: 1bbe4946-0be9-4205-8eb5-e1af48d97998
 		summarizeBy: sum
 		sourceColumn: losses
 
@@ -62,7 +62,8 @@ table team_standings
 
 	column win_pct
 		dataType: double
-		lineageTag: 99973ac0-7774-4654-9a00-f9532448773a
+		formatString: 0.0%
+		lineageTag: 67e708b8-d664-4158-b82b-6534e8cdd82c
 		summarizeBy: sum
 		sourceColumn: win_pct
 
@@ -71,7 +72,7 @@ table team_standings
 	column games_played
 		dataType: int64
 		formatString: 0
-		lineageTag: 1bdad8cf-cb24-4eed-9283-d97bf3d29bd5
+		lineageTag: 01452046-b69c-4351-baf0-a60db27ecc4a
 		summarizeBy: sum
 		sourceColumn: games_played
 
@@ -80,7 +81,7 @@ table team_standings
 	column runs_scored
 		dataType: int64
 		formatString: 0
-		lineageTag: 15e479f2-36fe-4cfc-9a7f-9ac361d2274f
+		lineageTag: 368db69f-c3d0-4bbb-8575-31f7b17c0b62
 		summarizeBy: sum
 		sourceColumn: runs_scored
 
@@ -89,7 +90,7 @@ table team_standings
 	column runs_allowed
 		dataType: int64
 		formatString: 0
-		lineageTag: 3dd29257-bd66-4aad-9f71-5faf6dbf8091
+		lineageTag: a62f3d14-2516-4254-8323-c2679ea7e53a
 		summarizeBy: sum
 		sourceColumn: runs_allowed
 
@@ -98,7 +99,7 @@ table team_standings
 	column run_differential
 		dataType: int64
 		formatString: 0
-		lineageTag: 8d6bbcfc-de30-42f3-b7a0-e33b267d18c2
+		lineageTag: 3dcfcf5c-d241-45fe-baf8-273fd33cf922
 		summarizeBy: sum
 		sourceColumn: run_differential
 
@@ -106,7 +107,8 @@ table team_standings
 
 	column pyth_win_pct
 		dataType: double
-		lineageTag: 71ced5db-f310-4faa-b54f-274681d6bcf5
+		formatString: 0.0%
+		lineageTag: 38103f75-6692-4611-8d70-05f4e7fca7ea
 		summarizeBy: sum
 		sourceColumn: pyth_win_pct
 
@@ -123,4 +125,3 @@ table team_standings
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

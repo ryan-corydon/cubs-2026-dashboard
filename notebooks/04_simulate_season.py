@@ -217,4 +217,32 @@ print(f"\nCubs: {cubs_row['division_win_pct']:.1%} to win NL Central, "
       f"{cubs_row['playoff_pct']:.1%} to make playoffs, "
       f"{cubs_row['world_series_pct']:.1%} to win World Series")
 
+# ============================================================
+# Cubs' next 10 games with per-game win probability
+# ============================================================
+from datetime import date as _date
+
+today_str = _date.today().isoformat()
+cubs_upcoming = remaining[
+    ((remaining["home_team_id"] == CUBS_ID) | (remaining["away_team_id"] == CUBS_ID))
+    & (remaining["date"] >= today_str)
+].sort_values("date").head(10).copy()
+
+upcoming_rows = []
+for _, g in cubs_upcoming.iterrows():
+    is_home = g["home_team_id"] == CUBS_ID
+    opponent_id = g["away_team_id"] if is_home else g["home_team_id"]
+    p_cubs_win = game_win_prob(CUBS_ID, opponent_id) if is_home else 1 - game_win_prob(opponent_id, CUBS_ID)
+    upcoming_rows.append({
+        "date": g["date"],
+        "opponent": name_by_id.get(opponent_id, "Unknown"),
+        "home_away": "Home" if is_home else "Away",
+        "cubs_win_probability": round(p_cubs_win, 4),
+    })
+
+upcoming_df = pd.DataFrame(upcoming_rows)
+upcoming_df.to_csv("../exports/cubs_upcoming_games.csv", index=False)
+print(f"\n=== Cubs next {len(upcoming_df)} games ===")
+print(upcoming_df.to_string(index=False))
+
 print("\nDone.")

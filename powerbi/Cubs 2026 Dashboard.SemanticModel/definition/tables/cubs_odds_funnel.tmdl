@@ -1,9 +1,9 @@
 table cubs_odds_funnel
-	lineageTag: e68e11dd-1edf-4d65-a8b2-c23b6f35039e
+	lineageTag: 2d203f28-f9e3-45b3-bd3e-d92e35b736dc
 
 	column stage
 		dataType: string
-		lineageTag: 796bfdac-7a36-488f-b082-a4bc93b01a29
+		lineageTag: 129f36a7-388c-4be3-9a6f-c20b6f88ef21
 		summarizeBy: none
 		sourceColumn: stage
 
@@ -11,7 +11,8 @@ table cubs_odds_funnel
 
 	column probability
 		dataType: double
-		lineageTag: fd1ca991-8a3f-46aa-8a6f-8d96f52ce7dc
+		formatString: 0.0%
+		lineageTag: 1f1f6ad0-3646-4de1-a21b-cbc1523434af
 		summarizeBy: sum
 		sourceColumn: probability
 
@@ -28,4 +29,3 @@ table cubs_odds_funnel
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-

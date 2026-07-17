@@ -1,9 +1,9 @@
 table metadata
-	lineageTag: be5b2777-543f-4e85-b91f-cc7a2532b2f9
+	lineageTag: 096ee6ba-4527-4a95-8b77-784dffcb6c99
 
 	column last_updated
 		dataType: string
-		lineageTag: d60de6b5-daee-4812-8451-e1d84626942f
+		lineageTag: ad7474a3-ab76-468a-b44e-2f4e57c61424
 		summarizeBy: none
 		sourceColumn: last_updated
 
@@ -20,4 +20,3 @@ table metadata
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
-
