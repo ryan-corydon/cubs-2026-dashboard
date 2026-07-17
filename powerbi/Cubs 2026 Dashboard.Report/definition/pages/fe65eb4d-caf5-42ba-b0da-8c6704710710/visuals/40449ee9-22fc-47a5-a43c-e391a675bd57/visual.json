@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "40449ee9-22fc-47a5-a43c-e391a675bd57",
+  "position": {
+    "x": 20,
+    "y": 250,
+    "z": 1003,
+    "height": 140,
+    "width": 1240,
+    "tabOrder": 1003
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "player"
+                }
+              },
+              "queryRef": "cubs_hitters.player",
+              "nativeQueryRef": "player"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_hitters"
+                    }
+                  },
+                  "Property": "OPS_plus"
+                }
+              },
+              "queryRef": "cubs_hitters.OPS_plus",
+              "nativeQueryRef": "OPS_plus"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hitters — OPS+ (100 = League Average)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d1d47f2c9d3a4de78f61",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_hitters"
+              }
+            },
+            "Property": "player"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e2e58f3d0e4b5ef89a72",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_hitters"
+              }
+            },
+            "Property": "OPS_plus"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

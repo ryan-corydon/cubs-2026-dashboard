@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9833d605-570d-402a-95bf-f5447151cb23",
+  "position": {
+    "x": 20,
+    "y": 550,
+    "z": 1004,
+    "height": 140,
+    "width": 1240,
+    "tabOrder": 1004
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_pitchers"
+                    }
+                  },
+                  "Property": "player"
+                }
+              },
+              "queryRef": "cubs_pitchers.player",
+              "nativeQueryRef": "player"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_pitchers"
+                    }
+                  },
+                  "Property": "ERA_plus"
+                }
+              },
+              "queryRef": "cubs_pitchers.ERA_plus",
+              "nativeQueryRef": "ERA_plus"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pitchers — ERA+ (100 = League Average)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f3f69a4e1f5c6f099b83",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "player"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a4a70b5f2a6d7f10ac94",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "ERA_plus"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
