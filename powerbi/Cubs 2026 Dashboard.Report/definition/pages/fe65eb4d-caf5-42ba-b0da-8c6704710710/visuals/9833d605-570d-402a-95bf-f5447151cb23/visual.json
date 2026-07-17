@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "cubs_pitchers.player",
-              "nativeQueryRef": "player",
-              "active": true
+              "nativeQueryRef": "Player",
+              "active": true,
+              "displayName": "Player"
             }
           ]
         },
@@ -51,7 +52,8 @@
                 }
               },
               "queryRef": "Sum(cubs_pitchers.ERA_plus)",
-              "nativeQueryRef": "ERA_plus"
+              "nativeQueryRef": "ERA +",
+              "displayName": "ERA +"
             }
           ]
         }
