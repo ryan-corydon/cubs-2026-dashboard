@@ -1,9 +1,9 @@
 table cubs_upcoming_games
-	lineageTag: 7f58a5a1-b14f-478c-b441-fb9370008c6b
+	lineageTag: 6d6e96d8-98e2-46ce-b160-0a328d9b8ff9
 
 	column date
 		dataType: string
-		lineageTag: 6a753d7a-7006-4e76-9df9-e3c15569c459
+		lineageTag: 74f86ae6-11dd-457f-b39e-93f80451ef2f
 		summarizeBy: none
 		sourceColumn: date
 
@@ -11,7 +11,7 @@ table cubs_upcoming_games
 
 	column opponent
 		dataType: string
-		lineageTag: cbc560c5-f510-4e5b-8ddf-c51d81abde50
+		lineageTag: 3cd65027-96bf-4a00-ad2b-87295b2b25d4
 		summarizeBy: none
 		sourceColumn: opponent
 
@@ -19,7 +19,7 @@ table cubs_upcoming_games
 
 	column home_away
 		dataType: string
-		lineageTag: 68d6d691-b5df-448d-96e0-b3e4ea5d22a6
+		lineageTag: 27a6fc79-9f52-4794-a94c-485b51770613
 		summarizeBy: none
 		sourceColumn: home_away
 
@@ -28,7 +28,7 @@ table cubs_upcoming_games
 	column cubs_win_probability
 		dataType: double
 		formatString: 0.0%
-		lineageTag: f5d99a5a-317f-489e-9c85-a97a04f56ba3
+		lineageTag: 8c3a4104-6600-49b8-be4d-7a0c4e3215c6
 		summarizeBy: sum
 		sourceColumn: cubs_win_probability
 

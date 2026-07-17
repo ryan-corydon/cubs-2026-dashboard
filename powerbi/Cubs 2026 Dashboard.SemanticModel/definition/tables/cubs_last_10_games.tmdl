@@ -1,0 +1,54 @@
+table cubs_last_10_games
+	lineageTag: 4d94d67e-19e4-4022-b1e4-86ab44e6c007
+
+	column date
+		dataType: string
+		lineageTag: 049a92bf-0157-4984-897f-e132467d3df1
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent
+		dataType: string
+		lineageTag: ae7b0969-499a-4718-920d-b7e568d8b0bb
+		summarizeBy: none
+		sourceColumn: opponent
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_away
+		dataType: string
+		lineageTag: d235e2c1-7697-418f-83c4-5975cb77ebf5
+		summarizeBy: none
+		sourceColumn: home_away
+
+		annotation SummarizationSetBy = Automatic
+
+	column result
+		dataType: string
+		lineageTag: bdc5040b-7680-4db4-b011-9d5073c3a0de
+		summarizeBy: none
+		sourceColumn: result
+
+		annotation SummarizationSetBy = Automatic
+
+	column score
+		dataType: string
+		lineageTag: ba282ad7-2a50-4cee-aa20-a54a7d388fc8
+		summarizeBy: none
+		sourceColumn: score
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cubs_last_10_games = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\cubs_last_10_games.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type text}, {"opponent", type text}, {"home_away", type text}, {"result", type text}, {"score", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

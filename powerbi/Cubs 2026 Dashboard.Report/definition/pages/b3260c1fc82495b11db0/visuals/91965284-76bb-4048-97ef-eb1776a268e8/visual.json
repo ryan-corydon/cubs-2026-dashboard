@@ -10,74 +10,83 @@
     "tabOrder": 1009
   },
   "visual": {
-    "visualType": "barChart",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "nl_central_standings"
+                      "Entity": "cubs_last_10_games"
                     }
                   },
-                  "Property": "team_name"
+                  "Property": "date"
                 }
               },
-              "queryRef": "nl_central_standings.team_name",
-              "nativeQueryRef": "team_name",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
+              "queryRef": "cubs_last_10_games.date",
+              "nativeQueryRef": "date"
+            },
             {
               "field": {
-                "Aggregation": {
+                "Column": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "nl_central_standings"
-                        }
-                      },
-                      "Property": "world_series_pct"
+                    "SourceRef": {
+                      "Entity": "cubs_last_10_games"
                     }
                   },
-                  "Function": 0
+                  "Property": "opponent"
                 }
               },
-              "queryRef": "Sum(nl_central_standings.world_series_pct)",
-              "nativeQueryRef": "world_series_pct"
+              "queryRef": "cubs_last_10_games.opponent",
+              "nativeQueryRef": "opponent"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_last_10_games"
+                    }
+                  },
+                  "Property": "home_away"
+                }
+              },
+              "queryRef": "cubs_last_10_games.home_away",
+              "nativeQueryRef": "home_away"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_last_10_games"
+                    }
+                  },
+                  "Property": "result"
+                }
+              },
+              "queryRef": "cubs_last_10_games.result",
+              "nativeQueryRef": "result"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cubs_last_10_games"
+                    }
+                  },
+                  "Property": "score"
+                }
+              },
+              "queryRef": "cubs_last_10_games.score",
+              "nativeQueryRef": "score"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Aggregation": {
-                "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "nl_central_standings"
-                      }
-                    },
-                    "Property": "world_series_pct"
-                  }
-                },
-                "Function": 0
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
-        "isDefaultSort": true
       }
     },
     "visualContainerObjects": {
@@ -87,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'World Series Odds — NL Central'"
+                  "Value": "'Cubs — Last 10 Games'"
                 }
               }
             }
@@ -95,42 +104,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "55b65bd0ca9901794244",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "nl_central_standings"
-              }
-            },
-            "Property": "team_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "4454f46a53da9fa59269",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "nl_central_standings"
-                  }
-                },
-                "Property": "world_series_pct"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

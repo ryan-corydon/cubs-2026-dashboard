@@ -36,6 +36,7 @@ TABLES = [
     "nl_central_standings",
     "cubs_odds_funnel",
     "cubs_upcoming_games",
+    "cubs_last_10_games",
     "cubs_hitters",
     "cubs_pitchers",
     "metadata",

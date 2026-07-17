@@ -1,10 +1,10 @@
 table season_odds
-	lineageTag: 42f01e5b-5097-4460-b533-73b2e201b486
+	lineageTag: 94d809cf-0be2-4b31-8418-666ccd071568
 
 	column team_id
 		dataType: int64
 		formatString: 0
-		lineageTag: 0385edd7-b212-4340-a206-98c124ef9ea2
+		lineageTag: 0b45a0d8-2440-40c0-b05d-70b1dff4e213
 		summarizeBy: sum
 		sourceColumn: team_id
 
@@ -12,7 +12,7 @@ table season_odds
 
 	column team_name
 		dataType: string
-		lineageTag: 09fdc22a-f545-4408-81d5-49b37f2913fa
+		lineageTag: dfbea8d8-b815-4a11-a717-9169b07210c9
 		summarizeBy: none
 		sourceColumn: team_name
 
@@ -20,7 +20,7 @@ table season_odds
 
 	column abbreviation
 		dataType: string
-		lineageTag: 5d270d93-f3b2-4f28-9b2d-90f9843a4ad2
+		lineageTag: efb20ae5-9250-4c4f-91c5-a2dda20ca641
 		summarizeBy: none
 		sourceColumn: abbreviation
 
@@ -28,7 +28,7 @@ table season_odds
 
 	column division
 		dataType: string
-		lineageTag: 13abfb81-a6c2-4257-84c5-17e313abfb8a
+		lineageTag: c976546c-cd66-43d2-ac80-332a1d187061
 		summarizeBy: none
 		sourceColumn: division
 
@@ -36,7 +36,7 @@ table season_odds
 
 	column league
 		dataType: string
-		lineageTag: 6d070508-66a3-4bde-9a81-f95696d083e0
+		lineageTag: 924abe89-7432-43ac-9820-3517506f042f
 		summarizeBy: none
 		sourceColumn: league
 
@@ -45,7 +45,7 @@ table season_odds
 	column current_wins
 		dataType: int64
 		formatString: 0
-		lineageTag: 7c3ffdde-6a57-4f1c-81d5-fbb7d59c03a4
+		lineageTag: 8e6723d4-8ebe-42ca-a824-90b7862e9598
 		summarizeBy: sum
 		sourceColumn: current_wins
 
@@ -53,7 +53,7 @@ table season_odds
 
 	column strength
 		dataType: double
-		lineageTag: b802d275-7ee7-4db7-a0ff-ab6dac0dd191
+		lineageTag: bcd04d41-8e09-49a3-b5c8-d8b6aab461dc
 		summarizeBy: sum
 		sourceColumn: strength
 
@@ -61,7 +61,7 @@ table season_odds
 
 	column avg_projected_wins
 		dataType: double
-		lineageTag: fbc0b354-4015-4e5d-ad11-e7e3fc8b913f
+		lineageTag: 87b3f922-7577-4807-adff-6d653e3087aa
 		summarizeBy: sum
 		sourceColumn: avg_projected_wins
 
@@ -70,7 +70,7 @@ table season_odds
 	column division_win_pct
 		dataType: double
 		formatString: 0.0%
-		lineageTag: 719a90b6-a2d1-47ba-9699-5423d7d9f453
+		lineageTag: 4cc6f6f6-f0f3-481b-8ac7-cf96106d66d0
 		summarizeBy: sum
 		sourceColumn: division_win_pct
 
@@ -79,7 +79,7 @@ table season_odds
 	column playoff_pct
 		dataType: double
 		formatString: 0.0%
-		lineageTag: cfa01325-e539-43ac-b046-832fbf5b2cb6
+		lineageTag: 66cecf81-b3b7-47ee-91f0-9d71281c02eb
 		summarizeBy: sum
 		sourceColumn: playoff_pct
 
@@ -88,7 +88,7 @@ table season_odds
 	column league_champ_pct
 		dataType: double
 		formatString: 0.0%
-		lineageTag: e4378d3a-7445-4a62-a5c9-8c51f3709dcb
+		lineageTag: 80f6bbbc-7e6d-417f-9fbb-5c8c8ac233c7
 		summarizeBy: sum
 		sourceColumn: league_champ_pct
 
@@ -97,7 +97,7 @@ table season_odds
 	column world_series_pct
 		dataType: double
 		formatString: 0.0%
-		lineageTag: 0a2be8c4-4715-41c8-8d13-a7e71e2954b0
+		lineageTag: 2bbae851-3002-41cb-8b26-a55bc9f27eef
 		summarizeBy: sum
 		sourceColumn: world_series_pct
 
@@ -105,19 +105,19 @@ table season_odds
 
 	measure 'Cubs World Series %' = CALCULATE(MAX(season_odds[world_series_pct]), season_odds[team_id] = 112)
 		formatString: 0.0%
-		lineageTag: 09341738-7872-4848-baee-fe7843bd089f
+		lineageTag: 5f7bbf13-ab84-4674-99cb-1874973ce2f0
 
 	measure 'Cubs Division %' = CALCULATE(MAX(season_odds[division_win_pct]), season_odds[team_id] = 112)
 		formatString: 0.0%
-		lineageTag: 0a909f02-eb29-49d5-810a-8ab19b373a67
+		lineageTag: 6185d190-057a-46ca-afc2-89fa0d8550b7
 
 	measure 'Cubs Playoff %' = CALCULATE(MAX(season_odds[playoff_pct]), season_odds[team_id] = 112)
 		formatString: 0.0%
-		lineageTag: f45f16b7-57da-421d-9873-a0bc6a1e356b
+		lineageTag: 35c1c406-66b0-48ca-8287-ddf3ed09f188
 
 	measure 'Cubs Avg Projected Wins' = CALCULATE(MAX(season_odds[avg_projected_wins]), season_odds[team_id] = 112)
 		formatString: 0.0
-		lineageTag: b0c5cd6f-2416-4d8d-b1ef-50bfb16d9e4d
+		lineageTag: 23939cbc-f644-4f8b-9aaa-aaa5b6740ffb
 
 	partition season_odds = m
 		mode: import

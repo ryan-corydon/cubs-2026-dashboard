@@ -1,9 +1,9 @@
 table metadata
-	lineageTag: 096ee6ba-4527-4a95-8b77-784dffcb6c99
+	lineageTag: 44e87efe-684f-4e8a-a53c-2cbaba283407
 
 	column last_updated
 		dataType: string
-		lineageTag: ad7474a3-ab76-468a-b44e-2f4e57c61424
+		lineageTag: 4dc2377d-5989-4a41-a2f7-951377734d8d
 		summarizeBy: none
 		sourceColumn: last_updated
 

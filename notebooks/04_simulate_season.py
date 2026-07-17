@@ -245,4 +245,32 @@ upcoming_df.to_csv("../exports/cubs_upcoming_games.csv", index=False)
 print(f"\n=== Cubs next {len(upcoming_df)} games ===")
 print(upcoming_df.to_string(index=False))
 
+# ============================================================
+# Cubs' last 10 games (actual results, for recent-form context)
+# ============================================================
+cubs_played = schedule[
+    ((schedule["home_team_id"] == CUBS_ID) | (schedule["away_team_id"] == CUBS_ID))
+    & (schedule["status"].isin(["Final", "Completed Early"]))
+].sort_values("date").tail(10).copy()
+
+recent_rows = []
+for _, g in cubs_played.iterrows():
+    is_home = g["home_team_id"] == CUBS_ID
+    opponent_id = g["away_team_id"] if is_home else g["home_team_id"]
+    cubs_score = g["home_score"] if is_home else g["away_score"]
+    opp_score = g["away_score"] if is_home else g["home_score"]
+    result = "W" if cubs_score > opp_score else ("L" if cubs_score < opp_score else "T")
+    recent_rows.append({
+        "date": g["date"],
+        "opponent": name_by_id.get(opponent_id, "Unknown"),
+        "home_away": "Home" if is_home else "Away",
+        "result": result,
+        "score": f"{int(cubs_score)}-{int(opp_score)}",
+    })
+
+recent_df = pd.DataFrame(recent_rows)
+recent_df.to_csv("../exports/cubs_last_10_games.csv", index=False)
+print(f"\n=== Cubs last {len(recent_df)} games ===")
+print(recent_df.to_string(index=False))
+
 print("\nDone.")

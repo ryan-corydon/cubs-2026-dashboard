@@ -1,9 +1,9 @@
 table cubs_pitchers
-	lineageTag: 2649eef9-a73e-4c1f-a1cc-f3c596a1902f
+	lineageTag: d58794dd-e2ca-442c-b3b1-4231130894f0
 
 	column player
 		dataType: string
-		lineageTag: e7ff37fd-e117-4f3a-8fa3-6cc4a4455804
+		lineageTag: 1ef71720-1411-49c8-a630-8cb9f1905263
 		summarizeBy: none
 		sourceColumn: player
 
@@ -12,7 +12,7 @@ table cubs_pitchers
 	column G
 		dataType: int64
 		formatString: 0
-		lineageTag: 0b2d56e9-8dfe-46a4-9dbd-656f3c94cff9
+		lineageTag: 1c801a3f-a665-478d-8b88-d39a7ef4c4b8
 		summarizeBy: sum
 		sourceColumn: G
 
@@ -21,7 +21,7 @@ table cubs_pitchers
 	column GS
 		dataType: int64
 		formatString: 0
-		lineageTag: ba23959c-6a01-44ba-8112-1c862c716d97
+		lineageTag: 55b18e1f-6fe2-4975-8ec5-ecda63ba8d2c
 		summarizeBy: sum
 		sourceColumn: GS
 
@@ -29,7 +29,7 @@ table cubs_pitchers
 
 	column W
 		dataType: double
-		lineageTag: db995f16-0121-4c95-9fcf-eb4abf99c788
+		lineageTag: 2e0129a7-c437-4299-b4dc-ff52540de97f
 		summarizeBy: sum
 		sourceColumn: W
 
@@ -37,7 +37,7 @@ table cubs_pitchers
 
 	column L
 		dataType: double
-		lineageTag: 25639fa5-61d3-48f0-8dea-b04e3a26ff64
+		lineageTag: 41de52ad-43a6-4ea8-9998-9532bf90b37f
 		summarizeBy: sum
 		sourceColumn: L
 
@@ -45,7 +45,7 @@ table cubs_pitchers
 
 	column SV
 		dataType: double
-		lineageTag: e3c0cfa3-473c-431f-aaa8-b7fbc8b4db4b
+		lineageTag: 62b4c76a-486d-4fca-9a61-3c10f73a7e30
 		summarizeBy: sum
 		sourceColumn: SV
 
@@ -53,7 +53,7 @@ table cubs_pitchers
 
 	column IP
 		dataType: double
-		lineageTag: ee08f8ad-20be-4e2b-a4fa-b4251c15dd7e
+		lineageTag: b27941a6-dcb8-46b9-b1fe-05e6edf4c1ec
 		summarizeBy: sum
 		sourceColumn: IP
 
@@ -61,7 +61,7 @@ table cubs_pitchers
 
 	column ERA
 		dataType: double
-		lineageTag: 7e702ccc-b6ba-47ae-bf57-638927629523
+		lineageTag: 89d1a9fe-169d-4a1b-b927-23689538df91
 		summarizeBy: sum
 		sourceColumn: ERA
 
@@ -69,7 +69,7 @@ table cubs_pitchers
 
 	column WHIP
 		dataType: double
-		lineageTag: 63674ddc-9564-4bde-ad5b-9b62ceae48e2
+		lineageTag: ab61515c-ddf6-4308-94fb-e5a309c6fa69
 		summarizeBy: sum
 		sourceColumn: WHIP
 
@@ -77,7 +77,7 @@ table cubs_pitchers
 
 	column FIP
 		dataType: double
-		lineageTag: dcba1882-2db1-4591-b0cf-fa682055d278
+		lineageTag: 62efe63b-6f54-4a09-b069-392a17a3a130
 		summarizeBy: sum
 		sourceColumn: FIP
 
@@ -85,7 +85,7 @@ table cubs_pitchers
 
 	column ERA_plus
 		dataType: double
-		lineageTag: 22bc24dd-70d4-48eb-b7e6-7283264bfd39
+		lineageTag: ebc1500e-b94d-4370-b460-20cb5d2ccfbd
 		summarizeBy: sum
 		sourceColumn: ERA_plus
 
@@ -94,7 +94,7 @@ table cubs_pitchers
 	column SO
 		dataType: int64
 		formatString: 0
-		lineageTag: 0e9dc306-37d9-4e9c-b95f-74b6c94ff908
+		lineageTag: 269ddd1b-849b-40ba-9213-86fb7455ed92
 		summarizeBy: sum
 		sourceColumn: SO
 
@@ -102,7 +102,7 @@ table cubs_pitchers
 
 	column WAR
 		dataType: double
-		lineageTag: af7c1d18-5569-4898-90bd-d40a7aadaa1a
+		lineageTag: 2345e99d-8116-49e1-b87d-736a67ab73d6
 		summarizeBy: sum
 		sourceColumn: WAR
 
