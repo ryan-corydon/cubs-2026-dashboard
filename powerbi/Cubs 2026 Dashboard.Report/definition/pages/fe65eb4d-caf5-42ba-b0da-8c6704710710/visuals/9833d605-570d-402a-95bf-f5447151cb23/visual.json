@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "9833d605-570d-402a-95bf-f5447151cb23",
   "position": {
     "x": 20,
@@ -10,7 +10,7 @@
     "tabOrder": 1004
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "query": {
       "queryState": {
         "Category": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "cubs_pitchers.player",
-              "nativeQueryRef": "player"
+              "nativeQueryRef": "player",
+              "active": true
             }
           ]
         },
@@ -35,20 +36,28 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "cubs_pitchers"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "ERA_plus"
                     }
                   },
-                  "Property": "ERA_plus"
+                  "Function": 0
                 }
               },
-              "queryRef": "cubs_pitchers.ERA_plus",
+              "queryRef": "Sum(cubs_pitchers.ERA_plus)",
               "nativeQueryRef": "ERA_plus"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
       }
     },
     "visualContainerObjects": {
@@ -70,7 +79,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "f3f69a4e1f5c6f099b83",
+        "name": "bdec03acd0d4ff7362f3",
         "field": {
           "Column": {
             "Expression": {
@@ -84,19 +93,25 @@
         "type": "Categorical"
       },
       {
-        "name": "a4a70b5f2a6d7f10ac94",
+        "name": "cbeb9a3fa2fddb8c5505",
         "field": {
-          "Column": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "cubs_pitchers"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "cubs_pitchers"
+                  }
+                },
+                "Property": "ERA_plus"
               }
             },
-            "Property": "ERA_plus"
+            "Function": 0
           }
         },
         "type": "Advanced"
       }
     ]
-  }
+  },
+  "isHidden": true
 }

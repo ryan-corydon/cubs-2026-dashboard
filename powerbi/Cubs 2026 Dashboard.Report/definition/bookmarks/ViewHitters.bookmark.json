@@ -1,28 +1,589 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
-  "name": "ViewHitters",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
   "displayName": "View Hitters",
+  "name": "ViewHitters",
+  "options": {
+    "targetVisualNames": []
+  },
   "explorationState": {
-    "version": "1.0",
+    "version": "1.3",
     "activeSection": "fe65eb4d-caf5-42ba-b0da-8c6704710710",
     "sections": {
       "fe65eb4d-caf5-42ba-b0da-8c6704710710": {
         "visualContainers": {
-          "a9fd9bdc-f530-4cf5-aba5-eecfd01912d7": {
+          "3ac1808f-06cc-443d-9781-421dfbee6c0f": {
             "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "40449ee9-22fc-47a5-a43c-e391a675bd57": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "eb1d15b87a25cc894fc2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5e1dea96b509e041c982",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "cubs_hitters"
+                            }
+                          },
+                          "Property": "OPS_plus"
+                        }
+                      },
+                      "Function": 0
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "4854bf21-b181-4b23-8bd7-4d1462ded9c1": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "540bc0f3-0dd3-4c73-a098-7cc01b97d367": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "6b3e93b9-eea8-4d22-b529-49400f4669ea": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9e6c2294e2a10579d8c9",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bb53fa9b4668050a9c0b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "position"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "30e572893a8213179bd1",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "G"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c0d902baa48f27951f32",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "PA"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9f80a259c84caf796485",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "HR"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "fe1caa2d6474e716cba0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "RBI"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "00c466c1ff6188e26f4f",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "AVG"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5a5d1231ddc07711bcbb",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "OBP"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "94b35d8a7e8e4098c93e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "SLG"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "32b61927819336cf29a4",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "OPS"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1ae2bf6a084333b3a9ad",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "OPS_plus"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "23d7564fa805a1a40ef9",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "WAR"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {}
+            }
+          },
+          "9833d605-570d-402a-95bf-f5447151cb23": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0d68d580a94efa23e317",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "859aabaee8667c75ad21",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "cubs_pitchers"
+                            }
+                          },
+                          "Property": "ERA_plus"
+                        }
+                      },
+                      "Function": 0
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  }
+                ]
+              },
               "display": {
                 "mode": "hidden"
               }
             }
           },
-          "9833d605-570d-402a-95bf-f5447151cb23": {
+          "a9fd9bdc-f530-4cf5-aba5-eecfd01912d7": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5d285e16af2c7df29c99",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "player"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a9d2fb57294a9e609e51",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "G"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8258b1583f46817a5a9d",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "GS"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4dc4de0eb32029c982f7",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "W"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3830c4759aaeda2e5b08",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "L"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bc819816148b29cd5d6c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "SV"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9877fff26b26a89ba492",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "IP"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ae8bdae9e89a04f719bc",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "ERA"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "be8c7402de67b2ede597",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "WHIP"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a7badf189e4a044ea6f8",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "FIP"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ca3f6aeba2f784800544",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "ERA_plus"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "dbcdcfd2177bd5ae5567",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "SO"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "38e409fb085254ef42e2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_pitchers"
+                        }
+                      },
+                      "Property": "WAR"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
             "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "33c31e02f90d6512c078": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "4030c96636ac482238a3": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
               "display": {
                 "mode": "hidden"
               }
             }
           }
         }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
       }
     }
   }

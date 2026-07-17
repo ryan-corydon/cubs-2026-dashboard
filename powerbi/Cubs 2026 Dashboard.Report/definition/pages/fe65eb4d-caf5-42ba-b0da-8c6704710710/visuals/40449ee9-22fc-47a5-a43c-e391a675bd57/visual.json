@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "40449ee9-22fc-47a5-a43c-e391a675bd57",
   "position": {
     "x": 20,
@@ -10,7 +10,7 @@
     "tabOrder": 1003
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "query": {
       "queryState": {
         "Category": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "cubs_hitters.player",
-              "nativeQueryRef": "player"
+              "nativeQueryRef": "player",
+              "active": true
             }
           ]
         },
@@ -35,20 +36,28 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "cubs_hitters"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_hitters"
+                        }
+                      },
+                      "Property": "OPS_plus"
                     }
                   },
-                  "Property": "OPS_plus"
+                  "Function": 0
                 }
               },
-              "queryRef": "cubs_hitters.OPS_plus",
+              "queryRef": "Sum(cubs_hitters.OPS_plus)",
               "nativeQueryRef": "OPS_plus"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
       }
     },
     "visualContainerObjects": {
@@ -70,7 +79,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "d1d47f2c9d3a4de78f61",
+        "name": "f8d4fa54d4f570073c64",
         "field": {
           "Column": {
             "Expression": {
@@ -84,15 +93,20 @@
         "type": "Categorical"
       },
       {
-        "name": "e2e58f3d0e4b5ef89a72",
+        "name": "e1c1d4b28def87d4ea39",
         "field": {
-          "Column": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "cubs_hitters"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "cubs_hitters"
+                  }
+                },
+                "Property": "OPS_plus"
               }
             },
-            "Property": "OPS_plus"
+            "Function": 0
           }
         },
         "type": "Advanced"

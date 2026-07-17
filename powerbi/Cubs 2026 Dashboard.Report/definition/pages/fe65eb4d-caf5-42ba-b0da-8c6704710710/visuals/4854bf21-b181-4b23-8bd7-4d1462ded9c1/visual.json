@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "4854bf21-b181-4b23-8bd7-4d1462ded9c1",
   "position": {
     "x": 20,
@@ -19,18 +19,14 @@
               {
                 "textRuns": [
                   {
-                    "value": "Player Ratings",
+                    "value": "Player Ratings - ",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "22px",
                       "color": "#0e3386"
                     }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
+                  },
                   {
                     "value": "WAR, OPS+, ERA+, and FIP for the current 26-man roster -- real advanced stats, not just batting average and ERA.",
                     "textStyle": {
