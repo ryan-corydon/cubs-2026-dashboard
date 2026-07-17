@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "b3602174-293c-4a14-b8c8-a561ccdfbb11",
   "position": {
-    "x": 956,
-    "y": 110,
+    "x": 956.22782532469034,
+    "y": 109.60714203326491,
     "z": 1004,
-    "height": 130,
-    "width": 292,
+    "height": 130.39470345336687,
+    "width": 304.254308057856,
     "tabOrder": 1004
   },
   "visual": {
@@ -48,5 +48,23 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "388c353fadacb71048fa",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "Cubs World Series %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "a6701714-3bc5-4fce-b3ba-886639026fc6",
   "position": {
-    "x": 620.54711246200611,
-    "y": 231.48936170212767,
+    "x": 619.84728598122217,
+    "y": 230.55295393203997,
     "z": 1008,
-    "height": 250.94224924012158,
-    "width": 599.14893617021278,
+    "height": 296.69519481418257,
+    "width": 599.05972456112022,
     "tabOrder": 1008
   },
   "visual": {
@@ -125,6 +125,25 @@
               "expr": {
                 "Literal": {
                   "Value": "'Cubs — Next 10 Games'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             }

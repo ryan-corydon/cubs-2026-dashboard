@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "2de6d45c-b561-4e6c-a0f4-6ba350e54850",
   "position": {
-    "x": 640,
-    "y": 260,
+    "x": 551.81526678816124,
+    "y": 260.78940690673375,
     "z": 1006,
-    "height": 440,
-    "width": 620,
+    "height": 438.42856813305963,
+    "width": 708.66686659438517,
     "tabOrder": 1006
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "season_odds.team_name",
-              "nativeQueryRef": "team_name"
+              "nativeQueryRef": "Team",
+              "displayName": "Team"
             },
             {
               "field": {
@@ -41,7 +42,8 @@
                 }
               },
               "queryRef": "season_odds.division",
-              "nativeQueryRef": "division"
+              "nativeQueryRef": "Division",
+              "displayName": "Division"
             },
             {
               "field": {
@@ -55,7 +57,8 @@
                 }
               },
               "queryRef": "season_odds.current_wins",
-              "nativeQueryRef": "current_wins"
+              "nativeQueryRef": "Wins",
+              "displayName": "Wins"
             },
             {
               "field": {
@@ -69,7 +72,8 @@
                 }
               },
               "queryRef": "season_odds.division_win_pct",
-              "nativeQueryRef": "division_win_pct"
+              "nativeQueryRef": "Division Win %",
+              "displayName": "Division Win %"
             },
             {
               "field": {
@@ -83,7 +87,8 @@
                 }
               },
               "queryRef": "season_odds.playoff_pct",
-              "nativeQueryRef": "playoff_pct"
+              "nativeQueryRef": "Playoff %",
+              "displayName": "Playoff %"
             },
             {
               "field": {
@@ -97,11 +102,166 @@
                 }
               },
               "queryRef": "season_odds.world_series_pct",
-              "nativeQueryRef": "world_series_pct"
+              "nativeQueryRef": "World Series %",
+              "displayName": "World Series %"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "season_odds"
+                  }
+                },
+                "Property": "current_wins"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "121.6773268508322D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.world_series_pct"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86.78756550708786D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.playoff_pct"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "114.1182300101362D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.division_win_pct"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.division_win_pct"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.playoff_pct"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.world_series_pct"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "season_odds.current_wins"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
@@ -118,5 +278,93 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f6bf47e2f9bcf8f5ac4d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f4d81b41a759364ddd1b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "division"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1165bf924b6a8b159c49",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "current_wins"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "20ae47f9cee47ebe5809",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "division_win_pct"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "fd5cfc755e238bc23483",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "playoff_pct"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "92339269ece819c75340",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "season_odds"
+              }
+            },
+            "Property": "world_series_pct"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

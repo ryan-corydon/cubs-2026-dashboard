@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "42672e95-2a17-47a2-9f03-fe7b47a3529f",
   "position": {
-    "x": 20,
-    "y": 260,
+    "x": 20.787561420101966,
+    "y": 260.78940690673375,
     "z": 1005,
-    "height": 440,
-    "width": 600,
+    "height": 438.42856813305963,
+    "width": 508.350365637039,
     "tabOrder": 1005
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
         "Category": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "cubs_odds_funnel.stage",
-              "nativeQueryRef": "stage",
-              "active": true
+              "nativeQueryRef": "Level",
+              "active": true,
+              "displayName": "Level"
             }
           ]
         },
@@ -36,21 +37,88 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "cubs_odds_funnel"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cubs_odds_funnel"
+                        }
+                      },
+                      "Property": "probability"
                     }
                   },
-                  "Property": "probability"
+                  "Function": 0
                 }
               },
-              "queryRef": "cubs_odds_funnel.probability",
-              "nativeQueryRef": "probability"
+              "queryRef": "Sum(cubs_odds_funnel.probability)",
+              "nativeQueryRef": "Probabilty",
+              "displayName": "Probabilty"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "cubs_odds_funnel"
+                      }
+                    },
+                    "Property": "probability"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
       }
+    },
+    "objects": {
+      "valueAxis": [
+        {
+          "properties": {
+            "titleColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
@@ -62,10 +130,59 @@
                   "Value": "'Cubs' Path to the World Series'"
                 }
               }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
             }
           }
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ea11becabc9ac89a0ddc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_odds_funnel"
+              }
+            },
+            "Property": "stage"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "90803fc24f0a647c7766",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "cubs_odds_funnel"
+                  }
+                },
+                "Property": "probability"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

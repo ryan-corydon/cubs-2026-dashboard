@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "91965284-76bb-4048-97ef-eb1776a268e8",
   "position": {
-    "x": 20.425531914893618,
-    "y": 231.48936170212767,
+    "x": 20.787561420101966,
+    "y": 230.55295393203997,
     "z": 1009,
-    "height": 250.94224924012158,
-    "width": 579.69604863221889,
+    "height": 296.69519481418257,
+    "width": 580.16194145193663,
     "tabOrder": 1009
   },
   "visual": {
@@ -161,6 +161,25 @@
               "expr": {
                 "Literal": {
                   "Value": "'Cubs — Last 10 Games'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             }

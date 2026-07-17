@@ -2476,12 +2476,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "wins": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "cub success": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -2512,36 +2506,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "success": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
-			          }
-			        },
-			        {
-			          "landslide": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
-			          }
-			        },
-			        {
-			          "conquest": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
-			          }
-			        },
-			        {
 			          "cub victory": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -2559,26 +2523,6 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "victory": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "triumph": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
 			          }
 			        }
 			      ]
@@ -4810,6 +4754,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.471
 			          }
+			        },
+			        {
+			          "Wins": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5022,6 +4976,16 @@ cultureInfo en-US
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Division Win %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5044,6 +5008,16 @@ cultureInfo en-US
 			            "Type": "Noun",
 			            "State": "Generated",
 			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Playoff %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -5090,6 +5064,16 @@ cultureInfo en-US
 			            "Type": "Noun",
 			            "State": "Generated",
 			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "World Series %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6919,6 +6903,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.452
 			          }
+			        },
+			        {
+			          "Level": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -7812,13 +7806,44 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Best Batter": {
+			          "best batter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "batter": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best batsman": {
+			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
+			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.9
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "best hitter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "batsman": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
 			          }
 			        }
 			      ]
@@ -7833,13 +7858,74 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Best Pitcher": {
+			          "best pitcher": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pitcher": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best decanter": {
+			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
+			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.9
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "best carafe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "decanter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "carafe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "best jug": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "jug": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
 			          }
 			        }
 			      ]
@@ -7854,19 +7940,664 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Best Fielder": {
+			          "best fielder": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fielder": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cubs best of": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cub best of": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "cubs_best_of": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "cub cream of": {
+			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
+			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.9
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "cub elite of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.player": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "player"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "player": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "actor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "performer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "entertainer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "trouper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "thespian": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "play-actor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "competitor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "contestant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "participant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.stat_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "stat_value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stat value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stat_value": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "stat assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stat worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "stat price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "stat cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "stat charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "stat rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "cubs_best_of.display_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cubs_best_of",
+			          "ConceptualProperty": "display_text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "display text": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "display_text": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "text": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "display manuscript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "display transcript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "display typescript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "display edition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "display version": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "manuscript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "transcript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "typescript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "edition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "version": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
 			          }
 			        }
 			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "cubs_best_of_has_best_batter": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_best_of"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_best_of": {
+			          "Target": {
+			            "Entity": "cubs_best_of"
+			          }
+			        },
+			        "cubs_best_of.best_batter": {
+			          "Target": {
+			            "Entity": "cubs_best_of.best_batter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.best_batter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_best_batter"
+			        }
+			      ]
+			    },
+			    "cubs_upcoming_game_has_cubs_win_probability": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_upcoming_games"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_upcoming_game": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game"
+			          }
+			        },
+			        "cubs_upcoming_game.cubs_win_probability": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game.cubs_win_probability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_upcoming_game"
+			            },
+			            "Object": {
+			              "Role": "cubs_upcoming_game.cubs_win_probability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_upcoming_games_have_cubs_win_probabilities"
+			        }
+			      ]
+			    },
+			    "cubs_upcoming_game_has_home_away": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_upcoming_games"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_upcoming_game": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game"
+			          }
+			        },
+			        "cubs_upcoming_game.home_away": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game.home_away"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_upcoming_game"
+			            },
+			            "Object": {
+			              "Role": "cubs_upcoming_game.home_away"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_upcoming_games_have_home_away"
+			        }
+			      ]
+			    },
+			    "cubs_upcoming_game_has_opponent": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_upcoming_games"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_upcoming_game": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game"
+			          }
+			        },
+			        "cubs_upcoming_game.opponent": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game.opponent"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_upcoming_game"
+			            },
+			            "Object": {
+			              "Role": "cubs_upcoming_game.opponent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_upcoming_games_have_opponents"
+			        }
+			      ]
+			    },
+			    "cubs_upcoming_game_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_upcoming_games"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_upcoming_game": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game"
+			          }
+			        },
+			        "cubs_upcoming_game.date": {
+			          "Target": {
+			            "Entity": "cubs_upcoming_game.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_upcoming_game"
+			            },
+			            "Object": {
+			              "Role": "cubs_upcoming_game.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_upcoming_games_have_dates"
+			        }
+			      ]
+			    },
 			    "cubs_last_10_game_has_score": {
 			      "Binding": {
 			        "ConceptualEntity": "cubs_last_10_games"
@@ -11143,119 +11874,218 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "cubs_upcoming_game_has_date": {
+			    "cubs_best_of_player_play_cubs_best_of": {
 			      "Binding": {
-			        "ConceptualEntity": "cubs_upcoming_games"
+			        "ConceptualEntity": "cubs_best_of"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "cubs_upcoming_game": {
+			        "cubs_best_of.player": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game"
+			            "Entity": "cubs_best_of.player"
 			          }
 			        },
-			        "cubs_upcoming_game.date": {
+			        "cubs_best_of": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game.date"
+			            "Entity": "cubs_best_of"
 			          }
 			        }
 			      },
 			      "Phrasings": [
 			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "cubs_best_of.player"
+			            },
+			            "Verbs": [
+			              {
+			                "play": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "cubs_best_of"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "players_play_cubs_best_of"
+			        },
+			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "cubs_upcoming_game"
+			              "Role": "cubs_best_of.player"
 			            },
 			            "Object": {
-			              "Role": "cubs_upcoming_game.date"
+			              "Role": "cubs_best_of"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "cubs_upcoming_games_have_dates"
+			          "ID": "players_have_cubs_best_of"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.player"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_players"
 			        }
 			      ]
 			    },
-			    "cubs_upcoming_game_has_opponent": {
+			    "cubs_best_of_best_fielder_field_cubs_best_of": {
 			      "Binding": {
-			        "ConceptualEntity": "cubs_upcoming_games"
+			        "ConceptualEntity": "cubs_best_of"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "cubs_upcoming_game": {
+			        "cubs_best_of.best_fielder": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game"
+			            "Entity": "cubs_best_of.best_fielder"
 			          }
 			        },
-			        "cubs_upcoming_game.opponent": {
+			        "cubs_best_of": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game.opponent"
+			            "Entity": "cubs_best_of"
 			          }
 			        }
 			      },
 			      "Phrasings": [
 			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "cubs_best_of.best_fielder"
+			            },
+			            "Verbs": [
+			              {
+			                "field": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "cubs_best_of"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "best_fielder_field_cubs_best_of"
+			        },
+			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "cubs_upcoming_game"
+			              "Role": "cubs_best_of.best_fielder"
 			            },
 			            "Object": {
-			              "Role": "cubs_upcoming_game.opponent"
+			              "Role": "cubs_best_of"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "cubs_upcoming_games_have_opponents"
+			          "ID": "best_fielder_have_cubs_best_of"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.best_fielder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_best_fielder"
 			        }
 			      ]
 			    },
-			    "cubs_upcoming_game_has_home_away": {
+			    "cubs_best_of_best_pitcher_pitch_cubs_best_of": {
 			      "Binding": {
-			        "ConceptualEntity": "cubs_upcoming_games"
+			        "ConceptualEntity": "cubs_best_of"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "cubs_upcoming_game": {
+			        "cubs_best_of.best_pitcher": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game"
+			            "Entity": "cubs_best_of.best_pitcher"
 			          }
 			        },
-			        "cubs_upcoming_game.home_away": {
+			        "cubs_best_of": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game.home_away"
+			            "Entity": "cubs_best_of"
 			          }
 			        }
 			      },
 			      "Phrasings": [
 			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "cubs_best_of.best_pitcher"
+			            },
+			            "Verbs": [
+			              {
+			                "pitch": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "cubs_best_of"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "best_pitcher_pitch_cubs_best_of"
+			        },
+			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "cubs_upcoming_game"
+			              "Role": "cubs_best_of.best_pitcher"
 			            },
 			            "Object": {
-			              "Role": "cubs_upcoming_game.home_away"
+			              "Role": "cubs_best_of"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "cubs_upcoming_games_have_home_away"
+			          "ID": "best_pitcher_have_cubs_best_of"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.best_pitcher"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_best_pitcher"
 			        }
 			      ]
 			    },
-			    "cubs_upcoming_game_has_cubs_win_probability": {
+			    "cubs_best_of_has_category": {
 			      "Binding": {
-			        "ConceptualEntity": "cubs_upcoming_games"
+			        "ConceptualEntity": "cubs_best_of"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "cubs_upcoming_game": {
+			        "cubs_best_of": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game"
+			            "Entity": "cubs_best_of"
 			          }
 			        },
-			        "cubs_upcoming_game.cubs_win_probability": {
+			        "cubs_best_of.category": {
 			          "Target": {
-			            "Entity": "cubs_upcoming_game.cubs_win_probability"
+			            "Entity": "cubs_best_of.category"
 			          }
 			        }
 			      },
@@ -11263,15 +12093,81 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "cubs_upcoming_game"
+			              "Role": "cubs_best_of"
 			            },
 			            "Object": {
-			              "Role": "cubs_upcoming_game.cubs_win_probability"
+			              "Role": "cubs_best_of.category"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "cubs_upcoming_games_have_cubs_win_probabilities"
+			          "ID": "cubs_best_of_have_categories"
+			        }
+			      ]
+			    },
+			    "cubs_best_of_has_stat_value": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_best_of"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_best_of": {
+			          "Target": {
+			            "Entity": "cubs_best_of"
+			          }
+			        },
+			        "cubs_best_of.stat_value": {
+			          "Target": {
+			            "Entity": "cubs_best_of.stat_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.stat_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_stat_values"
+			        }
+			      ]
+			    },
+			    "cubs_best_of_has_display_text": {
+			      "Binding": {
+			        "ConceptualEntity": "cubs_best_of"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cubs_best_of": {
+			          "Target": {
+			            "Entity": "cubs_best_of"
+			          }
+			        },
+			        "cubs_best_of.display_text": {
+			          "Target": {
+			            "Entity": "cubs_best_of.display_text"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "cubs_best_of"
+			            },
+			            "Object": {
+			              "Role": "cubs_best_of.display_text"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cubs_best_of_have_display_texts"
 			        }
 			      ]
 			    }

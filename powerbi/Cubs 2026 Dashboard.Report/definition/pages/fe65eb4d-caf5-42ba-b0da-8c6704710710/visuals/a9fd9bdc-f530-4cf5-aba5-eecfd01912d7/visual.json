@@ -201,6 +201,21 @@
         }
       }
     },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -216,5 +231,191 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5d285e16af2c7df29c99",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "player"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a9d2fb57294a9e609e51",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "G"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8258b1583f46817a5a9d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "GS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4dc4de0eb32029c982f7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "W"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3830c4759aaeda2e5b08",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "L"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bc819816148b29cd5d6c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "SV"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9877fff26b26a89ba492",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "IP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ae8bdae9e89a04f719bc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "ERA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "be8c7402de67b2ede597",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "WHIP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a7badf189e4a044ea6f8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "FIP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ca3f6aeba2f784800544",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "ERA_plus"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "dbcdcfd2177bd5ae5567",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "SO"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "38e409fb085254ef42e2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_pitchers"
+              }
+            },
+            "Property": "WAR"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
