@@ -1,0 +1,31 @@
+team_id,team_name,abbreviation,division,league,current_wins,strength,avg_projected_wins,division_win_pct,playoff_pct,league_champ_pct,world_series_pct
+119,Los Angeles Dodgers,LAD,National League West,National League,61,0.6417,102.7,0.9998,1.0,0.3958,0.2936
+158,Milwaukee Brewers,MIL,National League Central,National League,59,0.624,102.0,0.9652,1.0,0.322,0.2238
+139,Tampa Bay Rays,TB,American League East,American League,56,0.5659,96.0,0.694,0.9982,0.2876,0.1074
+147,New York Yankees,NYY,American League East,American League,54,0.581,93.4,0.3036,0.9946,0.2718,0.1068
+144,Atlanta Braves,ATL,National League East,National League,55,0.5898,95.4,0.8774,0.9846,0.1336,0.0796
+145,Chicago White Sox,CWS,American League Central,American League,50,0.5313,87.0,0.4724,0.8736,0.1466,0.043
+112,Chicago Cubs,CHC,National League Central,National League,54,0.5574,90.9,0.0302,0.88,0.0658,0.0304
+114,Cleveland Guardians,CLE,American League Central,American League,51,0.5118,87.3,0.4616,0.8904,0.1146,0.029
+140,Texas Rangers,TEX,American League West,American League,49,0.4965,82.3,0.4602,0.5468,0.0518,0.0132
+136,Seattle Mariners,SEA,American League West,American League,48,0.5071,81.7,0.4308,0.5076,0.05,0.0128
+143,Philadelphia Phillies,PHI,National League East,National League,54,0.5216,86.9,0.083,0.5718,0.0218,0.011
+146,Miami Marlins,MIA,National League East,National League,52,0.5309,85.9,0.038,0.4378,0.0222,0.011
+138,St. Louis Cardinals,STL,National League Central,National League,50,0.5162,86.3,0.0036,0.545,0.02,0.009
+111,Boston Red Sox,BOS,American League East,American League,46,0.5111,81.9,0.0022,0.4164,0.0298,0.0082
+134,Pittsburgh Pirates,PIT,National League Central,National League,50,0.5278,83.7,0.001,0.2922,0.012,0.007
+142,Minnesota Twins,MIN,American League Central,American League,48,0.4908,80.2,0.054,0.2994,0.0214,0.0052
+116,Detroit Tigers,DET,American League Central,American League,44,0.4929,78.0,0.012,0.1292,0.0092,0.0028
+117,Houston Astros,HOU,American League West,American League,47,0.4673,78.5,0.1078,0.1652,0.0106,0.0026
+109,Arizona Diamondbacks,AZ,National League West,National League,49,0.498,82.8,0.0002,0.171,0.0048,0.0018
+120,Washington Nationals,WSH,National League East,National League,48,0.5006,80.8,0.0016,0.0864,0.0016,0.0006
+110,Baltimore Orioles,BAL,American League East,American League,46,0.4775,77.5,0.0002,0.107,0.0038,0.0006
+141,Toronto Blue Jays,TOR,American League East,American League,45,0.465,76.3,0.0,0.0696,0.0028,0.0004
+135,San Diego Padres,SD,National League West,National League,48,0.4755,79.1,0.0,0.03,0.0004,0.0002
+121,New York Mets,NYM,National League East,National League,40,0.4234,66.4,0.0,0.0,0.0,0.0
+115,Colorado Rockies,COL,National League West,National League,39,0.4093,65.5,0.0,0.0,0.0,0.0
+113,Cincinnati Reds,CIN,National League Central,National League,43,0.4444,71.8,0.0,0.0012,0.0,0.0
+108,Los Angeles Angels,LAA,American League West,American League,38,0.4186,65.5,0.0002,0.0002,0.0,0.0
+118,Kansas City Royals,KC,American League Central,American League,38,0.4021,65.1,0.0,0.0002,0.0,0.0
+137,San Francisco Giants,SF,National League West,National League,41,0.4294,70.2,0.0,0.0,0.0,0.0
+133,Athletics,ATH,American League West,American League,41,0.4129,69.0,0.001,0.0016,0.0,0.0
