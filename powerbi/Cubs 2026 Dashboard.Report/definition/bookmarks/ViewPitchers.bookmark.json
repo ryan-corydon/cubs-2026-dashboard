@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
+  "name": "ViewPitchers",
+  "displayName": "View Pitchers",
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "fe65eb4d-caf5-42ba-b0da-8c6704710710",
+    "sections": {
+      "fe65eb4d-caf5-42ba-b0da-8c6704710710": {
+        "visualContainers": {
+          "6b3e93b9-eea8-4d22-b529-49400f4669ea": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "40449ee9-22fc-47a5-a43c-e391a675bd57": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

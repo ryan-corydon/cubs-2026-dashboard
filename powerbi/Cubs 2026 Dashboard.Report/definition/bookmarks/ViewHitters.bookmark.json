@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
+  "name": "ViewHitters",
+  "displayName": "View Hitters",
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "fe65eb4d-caf5-42ba-b0da-8c6704710710",
+    "sections": {
+      "fe65eb4d-caf5-42ba-b0da-8c6704710710": {
+        "visualContainers": {
+          "a9fd9bdc-f530-4cf5-aba5-eecfd01912d7": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "9833d605-570d-402a-95bf-f5447151cb23": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
