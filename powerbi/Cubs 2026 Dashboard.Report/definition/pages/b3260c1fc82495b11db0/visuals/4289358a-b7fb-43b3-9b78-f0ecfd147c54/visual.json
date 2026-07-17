@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "4289358a-b7fb-43b3-9b78-f0ecfd147c54",
+  "position": {
+    "x": 20,
+    "y": 110,
+    "width": 228,
+    "height": 110,
+    "z": 1003,
+    "tabOrder": 1003
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "division_rankings"
+                    }
+                  },
+                  "Property": "Cubs Record"
+                }
+              },
+              "queryRef": "division_rankings.Cubs Record",
+              "nativeQueryRef": "Cubs Record"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {}
+  }
+}

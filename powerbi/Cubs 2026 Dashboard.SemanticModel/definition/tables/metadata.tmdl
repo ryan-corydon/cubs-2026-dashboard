@@ -1,0 +1,22 @@
+table metadata
+	lineageTag: e71a5634-69fd-4c06-abd1-2eaea317e9d9
+
+	column last_updated
+		dataType: string
+		lineageTag: a322aa4a-8ef3-4ec0-9036-3ae1c58ed8b5
+		summarizeBy: none
+		sourceColumn: last_updated
+
+		annotation SummarizationSetBy = Automatic
+
+	partition metadata = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\metadata.csv"),[Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"last_updated", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

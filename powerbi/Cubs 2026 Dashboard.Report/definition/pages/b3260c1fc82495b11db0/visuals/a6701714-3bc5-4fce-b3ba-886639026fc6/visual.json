@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a6701714-3bc5-4fce-b3ba-886639026fc6",
+  "position": {
+    "x": 20,
+    "y": 250,
+    "width": 600,
+    "height": 450,
+    "z": 1008,
+    "tabOrder": 1008
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "division_rank"
+                }
+              },
+              "queryRef": "nl_central_standings.division_rank",
+              "nativeQueryRef": "division_rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "nl_central_standings.team_name",
+              "nativeQueryRef": "team_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "wins"
+                }
+              },
+              "queryRef": "nl_central_standings.wins",
+              "nativeQueryRef": "wins"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "losses"
+                }
+              },
+              "queryRef": "nl_central_standings.losses",
+              "nativeQueryRef": "losses"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "win_pct"
+                }
+              },
+              "queryRef": "nl_central_standings.win_pct",
+              "nativeQueryRef": "win_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "games_back"
+                }
+              },
+              "queryRef": "nl_central_standings.games_back",
+              "nativeQueryRef": "games_back"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "run_differential"
+                }
+              },
+              "queryRef": "nl_central_standings.run_differential",
+              "nativeQueryRef": "run_differential"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "pyth_win_pct"
+                }
+              },
+              "queryRef": "nl_central_standings.pyth_win_pct",
+              "nativeQueryRef": "pyth_win_pct"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'NL Central Standings'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

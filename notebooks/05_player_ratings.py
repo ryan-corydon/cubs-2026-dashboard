@@ -66,9 +66,8 @@ pitchers["FIP"] = (
 
 pitchers_out = pitchers[[
     "display_name", "G", "GS", "W", "L", "SV", "IP", "ERA", "WHIP", "FIP", "ERA_plus", "SO", "WAR"
-]].rename(columns={"display_name": "player", "ERA_plus": "ERA_plus_"})
-pitchers_out = pitchers_out.rename(columns={"ERA_plus_": "ERA+"})
-pitchers_out["ERA+"] = pitchers_out["ERA+"].round(0)
+]].rename(columns={"display_name": "player"})
+pitchers_out["ERA_plus"] = pitchers_out["ERA_plus"].round(0)
 pitchers_out = pitchers_out.sort_values("WAR", ascending=False)
 pitchers_out.to_csv("../exports/cubs_pitchers.csv", index=False)
 print("\n=== Pitchers ===")

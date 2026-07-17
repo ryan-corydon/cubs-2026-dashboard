@@ -1,0 +1,125 @@
+table team_standings
+	lineageTag: 6cbaf67b-17c3-41a8-b49a-db09534a38de
+
+	column team_id
+		dataType: int64
+		formatString: 0
+		lineageTag: fbc4ce8b-3e00-4379-b9be-e4331f81abfc
+		summarizeBy: sum
+		sourceColumn: team_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column team_name
+		dataType: string
+		lineageTag: 8bd29eb1-c910-4869-850a-d26860c9769e
+		summarizeBy: none
+		sourceColumn: team_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column abbreviation
+		dataType: string
+		lineageTag: 44b886db-7b5d-42ac-92c2-5cf775255325
+		summarizeBy: none
+		sourceColumn: abbreviation
+
+		annotation SummarizationSetBy = Automatic
+
+	column division
+		dataType: string
+		lineageTag: 3ffb9515-3d4e-49ff-999c-45c47d32ed97
+		summarizeBy: none
+		sourceColumn: division
+
+		annotation SummarizationSetBy = Automatic
+
+	column league
+		dataType: string
+		lineageTag: d7daaad0-f28e-4141-90ac-23888a4e0607
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = Automatic
+
+	column wins
+		dataType: int64
+		formatString: 0
+		lineageTag: 13736889-2562-4cef-96e6-736858a5d478
+		summarizeBy: sum
+		sourceColumn: wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column losses
+		dataType: int64
+		formatString: 0
+		lineageTag: 08c8aa55-6711-469d-b98c-669436583ece
+		summarizeBy: sum
+		sourceColumn: losses
+
+		annotation SummarizationSetBy = Automatic
+
+	column win_pct
+		dataType: double
+		lineageTag: d9073b10-a767-439e-80ec-54fb1558bd66
+		summarizeBy: sum
+		sourceColumn: win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column games_played
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b106dab-364a-4982-8555-02eb00235c2a
+		summarizeBy: sum
+		sourceColumn: games_played
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: a2f1ce24-f587-4b78-a5d4-7f4901968d86
+		summarizeBy: sum
+		sourceColumn: runs_scored
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_allowed
+		dataType: int64
+		formatString: 0
+		lineageTag: ae2d165f-1d66-49f7-8aaa-cc9abfc55f2f
+		summarizeBy: sum
+		sourceColumn: runs_allowed
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_differential
+		dataType: int64
+		formatString: 0
+		lineageTag: 825c2c3e-bd79-448b-92f3-df1b8b78630f
+		summarizeBy: sum
+		sourceColumn: run_differential
+
+		annotation SummarizationSetBy = Automatic
+
+	column pyth_win_pct
+		dataType: double
+		lineageTag: b1525637-1c41-4c40-a364-98e03e1fb2b0
+		summarizeBy: sum
+		sourceColumn: pyth_win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition team_standings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\team_standings.csv"),[Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"team_id", Int64.Type}, {"team_name", type text}, {"abbreviation", type text}, {"division", type text}, {"league", type text}, {"wins", Int64.Type}, {"losses", Int64.Type}, {"win_pct", type number}, {"games_played", Int64.Type}, {"runs_scored", Int64.Type}, {"runs_allowed", Int64.Type}, {"run_differential", Int64.Type}, {"pyth_win_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

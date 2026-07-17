@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "64467bac-8298-493e-85a9-f01757ab5730",
+  "position": {
+    "x": 263,
+    "y": 110,
+    "width": 228,
+    "height": 110,
+    "z": 1004,
+    "tabOrder": 1004
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "division_rankings"
+                    }
+                  },
+                  "Property": "Cubs Games Back"
+                }
+              },
+              "queryRef": "division_rankings.Cubs Games Back",
+              "nativeQueryRef": "Cubs Games Back"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {}
+  }
+}

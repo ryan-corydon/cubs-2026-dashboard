@@ -1,0 +1,114 @@
+table cubs_hitters
+	lineageTag: ac4fb00a-a65c-416d-9d05-25b9ee18fb07
+
+	column player
+		dataType: string
+		lineageTag: 3dfcddff-ab1e-4e2a-924f-71ef0cb97f00
+		summarizeBy: none
+		sourceColumn: player
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: c27cbd02-dc8b-4cac-a619-e9b35d18f12b
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column G
+		dataType: int64
+		formatString: 0
+		lineageTag: dd8b5992-56b4-4a9b-8149-3746ee439ce7
+		summarizeBy: sum
+		sourceColumn: G
+
+		annotation SummarizationSetBy = Automatic
+
+	column PA
+		dataType: int64
+		formatString: 0
+		lineageTag: 72fac5d9-947f-4ea1-b380-01b68ad921e0
+		summarizeBy: sum
+		sourceColumn: PA
+
+		annotation SummarizationSetBy = Automatic
+
+	column HR
+		dataType: int64
+		formatString: 0
+		lineageTag: 2613abf4-35df-4ab1-b646-e637fd029396
+		summarizeBy: sum
+		sourceColumn: HR
+
+		annotation SummarizationSetBy = Automatic
+
+	column RBI
+		dataType: int64
+		formatString: 0
+		lineageTag: 94d5cb4f-9b5b-46dc-ae40-6a28df4f7a54
+		summarizeBy: sum
+		sourceColumn: RBI
+
+		annotation SummarizationSetBy = Automatic
+
+	column AVG
+		dataType: double
+		lineageTag: 5da01126-bae3-4b6c-ac91-990ec48fb22e
+		summarizeBy: sum
+		sourceColumn: AVG
+
+		annotation SummarizationSetBy = Automatic
+
+	column OBP
+		dataType: double
+		lineageTag: d5b8056b-189b-4cd1-9e36-e11f4d9fedb7
+		summarizeBy: sum
+		sourceColumn: OBP
+
+		annotation SummarizationSetBy = Automatic
+
+	column SLG
+		dataType: double
+		lineageTag: 4cb98d2f-75a5-4340-9c1e-401e24e856c8
+		summarizeBy: sum
+		sourceColumn: SLG
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS
+		dataType: double
+		lineageTag: 7c810a4d-4961-4b89-bd53-127624b6e72f
+		summarizeBy: sum
+		sourceColumn: OPS
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_plus
+		dataType: double
+		lineageTag: f8b508df-301a-4688-bffc-f7535fc05e37
+		summarizeBy: sum
+		sourceColumn: OPS_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column WAR
+		dataType: double
+		lineageTag: 70299807-953d-4214-acc8-8e700d8ef4ab
+		summarizeBy: sum
+		sourceColumn: WAR
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cubs_hitters = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\cubs_hitters.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"player", type text}, {"position", type text}, {"G", Int64.Type}, {"PA", Int64.Type}, {"HR", Int64.Type}, {"RBI", Int64.Type}, {"AVG", type number}, {"OBP", type number}, {"SLG", type number}, {"OPS", type number}, {"OPS_plus", type number}, {"WAR", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

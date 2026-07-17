@@ -1,0 +1,128 @@
+table season_odds
+	lineageTag: f11c2be6-7a6b-45b2-8db0-6781b63cae21
+
+	column team_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e786e63-30c6-4c1b-b5e5-54743e26db81
+		summarizeBy: sum
+		sourceColumn: team_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column team_name
+		dataType: string
+		lineageTag: 2e8a8ee7-d793-43b1-af0d-5e313b30d568
+		summarizeBy: none
+		sourceColumn: team_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column abbreviation
+		dataType: string
+		lineageTag: 2f6b68b9-a805-4073-ae36-0273199378af
+		summarizeBy: none
+		sourceColumn: abbreviation
+
+		annotation SummarizationSetBy = Automatic
+
+	column division
+		dataType: string
+		lineageTag: ec611bd7-499f-4522-991d-ca55db7117b7
+		summarizeBy: none
+		sourceColumn: division
+
+		annotation SummarizationSetBy = Automatic
+
+	column league
+		dataType: string
+		lineageTag: 42080a3c-1cca-4f6d-a565-b530625d82e7
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = Automatic
+
+	column current_wins
+		dataType: int64
+		formatString: 0
+		lineageTag: dce06032-0de7-4fa1-b3ab-12083f0aca57
+		summarizeBy: sum
+		sourceColumn: current_wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column strength
+		dataType: double
+		lineageTag: 9fcb2c2a-9b8d-474b-a5a7-e27f2d60a845
+		summarizeBy: sum
+		sourceColumn: strength
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_projected_wins
+		dataType: double
+		lineageTag: 8cafa1e6-fa2b-4a21-a8f1-34fb2d318081
+		summarizeBy: sum
+		sourceColumn: avg_projected_wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column division_win_pct
+		dataType: double
+		lineageTag: 68ee5591-0de8-4cb8-93c2-306c59b4c8c6
+		summarizeBy: sum
+		sourceColumn: division_win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column playoff_pct
+		dataType: double
+		lineageTag: f04fb5f2-f4ce-44e6-8d25-2d00a1042b1e
+		summarizeBy: sum
+		sourceColumn: playoff_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column league_champ_pct
+		dataType: double
+		lineageTag: 9afc4134-ec35-45c7-83b5-b7ba4407b84b
+		summarizeBy: sum
+		sourceColumn: league_champ_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column world_series_pct
+		dataType: double
+		lineageTag: 4adc83fc-c6b2-451e-9709-d105dbc23ae7
+		summarizeBy: sum
+		sourceColumn: world_series_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Cubs World Series %' = CALCULATE(MAX(season_odds[world_series_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 00529290-815c-486b-be12-ab9281ace637
+
+	measure 'Cubs Division %' = CALCULATE(MAX(season_odds[division_win_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 5be4791a-3f29-4083-ba35-2c6104f1065f
+
+	measure 'Cubs Playoff %' = CALCULATE(MAX(season_odds[playoff_pct]), season_odds[team_id] = 112)
+		formatString: 0.0%
+		lineageTag: 16070ff1-88c8-4294-af18-4a6401d47f1c
+
+	measure 'Cubs Avg Projected Wins' = CALCULATE(MAX(season_odds[avg_projected_wins]), season_odds[team_id] = 112)
+		formatString: 0.0
+		lineageTag: 4244e036-c5db-469c-b227-c8d797cfdeef
+
+	partition season_odds = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\season_odds.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"team_id", Int64.Type}, {"team_name", type text}, {"abbreviation", type text}, {"division", type text}, {"league", type text}, {"current_wins", Int64.Type}, {"strength", type number}, {"avg_projected_wins", type number}, {"division_win_pct", type number}, {"playoff_pct", type number}, {"league_champ_pct", type number}, {"world_series_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

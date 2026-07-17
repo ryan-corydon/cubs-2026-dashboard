@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Cubs 2026 Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6920a580-54cc-4c6b-a676-d4347ec26b75"
+  }
+}

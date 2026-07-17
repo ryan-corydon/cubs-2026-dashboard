@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "91965284-76bb-4048-97ef-eb1776a268e8",
+  "position": {
+    "x": 640,
+    "y": 250,
+    "width": 620,
+    "height": 450,
+    "z": 1009,
+    "tabOrder": 1009
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "nl_central_standings.team_name",
+              "nativeQueryRef": "team_name"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nl_central_standings"
+                    }
+                  },
+                  "Property": "world_series_pct"
+                }
+              },
+              "queryRef": "nl_central_standings.world_series_pct",
+              "nativeQueryRef": "world_series_pct"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'World Series Odds \u2014 NL Central'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

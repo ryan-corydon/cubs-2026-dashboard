@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "3841b025-482d-4347-b970-c8da87533fea",
+  "position": {
+    "x": 749,
+    "y": 110,
+    "width": 228,
+    "height": 110,
+    "z": 1006,
+    "tabOrder": 1006
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "season_odds"
+                    }
+                  },
+                  "Property": "Cubs Playoff %"
+                }
+              },
+              "queryRef": "season_odds.Cubs Playoff %",
+              "nativeQueryRef": "Cubs Playoff %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {}
+  }
+}

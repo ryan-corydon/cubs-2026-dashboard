@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Cubs 2026 Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "806dd883-7c86-417d-9bb9-8529aea34a3c"
+  }
+}

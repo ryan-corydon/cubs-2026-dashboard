@@ -1,0 +1,6 @@
+division_rank,team_id,team_name,abbreviation,wins,losses,win_pct,games_back,run_differential,pyth_win_pct,division_win_pct,playoff_pct,world_series_pct
+1,158,Milwaukee Brewers,MIL,59,37,0.615,0.0,126,0.633,0.9652,1.0,0.2238
+2,112,Chicago Cubs,CHC,54,42,0.563,5.0,52,0.5518,0.0302,0.88,0.0304
+3,138,St. Louis Cardinals,STL,50,45,0.526,8.5,6,0.5064,0.0036,0.545,0.009
+4,134,Pittsburgh Pirates,PIT,50,47,0.515,9.5,44,0.5407,0.001,0.2922,0.007
+5,113,Cincinnati Reds,CIN,43,52,0.453,15.5,-60,0.4357,0.0,0.0012,0.0

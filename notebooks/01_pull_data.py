@@ -8,6 +8,7 @@ Pull all raw 2026 MLB data needed for the dashboard:
 - Cubs pitcher stats (Baseball-Reference stats + bWAR, includes ERA+)
 """
 import time
+from datetime import date
 import requests
 import pandas as pd
 import pybaseball as pb
@@ -178,5 +179,12 @@ war_pitch = pb.bwar_pitch(return_all=False)
 war_pitch_2026 = war_pitch[(war_pitch["year_ID"] == SEASON) & (war_pitch["mlb_ID"].isin(cubs_ids))].copy()
 war_pitch_2026.to_csv(f"{DATA_DIR}/cubs_pitching_war.csv", index=False)
 print(f"cubs pitching WAR: {war_pitch_2026.shape[0]} rows")
+
+# ============================================================
+# Metadata (pull timestamp, shown on the dashboard)
+# ============================================================
+pd.DataFrame([{"last_updated": date.today().strftime("%B %d, %Y")}]).to_csv(
+    "../exports/metadata.csv", index=False
+)
 
 print("\nDone.")

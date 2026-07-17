@@ -1,0 +1,121 @@
+table cubs_pitchers
+	lineageTag: 451af40c-4383-42ad-a3a2-3aa2c44b6e25
+
+	column player
+		dataType: string
+		lineageTag: e43e941d-0373-466b-ba8a-6a90dfd1035f
+		summarizeBy: none
+		sourceColumn: player
+
+		annotation SummarizationSetBy = Automatic
+
+	column G
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a8a3e39-d29c-4af4-91c5-3c014139a4fc
+		summarizeBy: sum
+		sourceColumn: G
+
+		annotation SummarizationSetBy = Automatic
+
+	column GS
+		dataType: int64
+		formatString: 0
+		lineageTag: 75bbafe9-5561-4706-bbc5-8eba7b53e632
+		summarizeBy: sum
+		sourceColumn: GS
+
+		annotation SummarizationSetBy = Automatic
+
+	column W
+		dataType: double
+		lineageTag: 45b9c8ab-5a38-4f53-bf0e-6d505783f196
+		summarizeBy: sum
+		sourceColumn: W
+
+		annotation SummarizationSetBy = Automatic
+
+	column L
+		dataType: double
+		lineageTag: b09cae02-3ef8-478a-9f41-0510be394c9f
+		summarizeBy: sum
+		sourceColumn: L
+
+		annotation SummarizationSetBy = Automatic
+
+	column SV
+		dataType: double
+		lineageTag: 68591f53-b550-4136-9061-e4024cc638d5
+		summarizeBy: sum
+		sourceColumn: SV
+
+		annotation SummarizationSetBy = Automatic
+
+	column IP
+		dataType: double
+		lineageTag: 73da5919-e62f-4891-8d21-59ee5612871b
+		summarizeBy: sum
+		sourceColumn: IP
+
+		annotation SummarizationSetBy = Automatic
+
+	column ERA
+		dataType: double
+		lineageTag: cbdb525d-a97f-48f1-98ac-07ca49968e8a
+		summarizeBy: sum
+		sourceColumn: ERA
+
+		annotation SummarizationSetBy = Automatic
+
+	column WHIP
+		dataType: double
+		lineageTag: 237264b9-bba6-4700-9ab6-f7194b90ea24
+		summarizeBy: sum
+		sourceColumn: WHIP
+
+		annotation SummarizationSetBy = Automatic
+
+	column FIP
+		dataType: double
+		lineageTag: 8640041f-6072-40c5-b042-be2b99723118
+		summarizeBy: sum
+		sourceColumn: FIP
+
+		annotation SummarizationSetBy = Automatic
+
+	column ERA_plus
+		dataType: double
+		lineageTag: 1e56e830-7532-4837-9247-d398d47ae24c
+		summarizeBy: sum
+		sourceColumn: ERA_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column SO
+		dataType: int64
+		formatString: 0
+		lineageTag: f83d9c93-91c2-473f-ac37-7c83a6df0880
+		summarizeBy: sum
+		sourceColumn: SO
+
+		annotation SummarizationSetBy = Automatic
+
+	column WAR
+		dataType: double
+		lineageTag: 485d4765-9959-470c-8dfa-4779aa713cc8
+		summarizeBy: sum
+		sourceColumn: WAR
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cubs_pitchers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Ryan\Desktop\cubs-2026-dashboard\exports\cubs_pitchers.csv"),[Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"player", type text}, {"G", Int64.Type}, {"GS", Int64.Type}, {"W", type number}, {"L", type number}, {"SV", type number}, {"IP", type number}, {"ERA", type number}, {"WHIP", type number}, {"FIP", type number}, {"ERA_plus", type number}, {"SO", Int64.Type}, {"WAR", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

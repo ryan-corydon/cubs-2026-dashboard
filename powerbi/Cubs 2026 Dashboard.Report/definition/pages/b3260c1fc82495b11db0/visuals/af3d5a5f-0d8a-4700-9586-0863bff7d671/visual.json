@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "af3d5a5f-0d8a-4700-9586-0863bff7d671",
+  "position": {
+    "x": 920,
+    "y": 20,
+    "width": 340,
+    "height": 70,
+    "z": 1002,
+    "tabOrder": 1002
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "metadata"
+                    }
+                  },
+                  "Property": "last_updated"
+                }
+              },
+              "queryRef": "metadata.last_updated",
+              "nativeQueryRef": "last_updated"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Last Updated'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
