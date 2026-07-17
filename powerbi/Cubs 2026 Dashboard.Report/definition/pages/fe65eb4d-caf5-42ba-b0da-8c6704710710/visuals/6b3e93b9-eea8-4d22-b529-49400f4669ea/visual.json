@@ -4,9 +4,9 @@
   "position": {
     "x": 20,
     "y": 100,
-    "width": 1240,
-    "height": 290,
     "z": 1001,
+    "height": 290,
+    "width": 1240,
     "tabOrder": 1001
   },
   "visual": {
@@ -187,7 +187,6 @@
         }
       }
     },
-    "objects": {},
     "visualContainerObjects": {
       "title": [
         {

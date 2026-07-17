@@ -19,6 +19,7 @@ ref table metadata
 ref table nl_central_standings
 ref table season_odds
 ref table team_standings
+ref table cubs_odds_funnel
 
 ref cultureInfo en-US
 

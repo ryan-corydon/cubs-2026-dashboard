@@ -4,9 +4,9 @@
   "position": {
     "x": 20,
     "y": 260,
-    "width": 600,
-    "height": 440,
     "z": 1005,
+    "height": 440,
+    "width": 600,
     "tabOrder": 1005
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "cubs_odds_funnel.stage",
-              "nativeQueryRef": "stage"
+              "nativeQueryRef": "stage",
+              "active": true
             }
           ]
         },
@@ -51,7 +52,6 @@
         }
       }
     },
-    "objects": {},
     "visualContainerObjects": {
       "title": [
         {

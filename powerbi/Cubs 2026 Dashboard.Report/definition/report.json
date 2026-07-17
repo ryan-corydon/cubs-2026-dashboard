@@ -52,6 +52,11 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "cubs_logo2149678814976621.jpg",
+          "path": "cubs_logo2149678814976621.jpg",
+          "type": "Image"
+        },
+        {
           "name": "Cubs_Theme0823819307158159.json",
           "path": "Cubs_Theme0823819307158159.json",
           "type": "CustomTheme"

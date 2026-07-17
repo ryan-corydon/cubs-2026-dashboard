@@ -28,3 +28,4 @@ table cubs_odds_funnel
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+
