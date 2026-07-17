@@ -1,10 +1,10 @@
 table division_rankings
-	lineageTag: f08e475a-c1c8-43a2-8aa1-4bee5c21f484
+	lineageTag: c9ad3bd5-6863-4b4e-afcf-82f7dd19f366
 
 	column team_id
 		dataType: int64
 		formatString: 0
-		lineageTag: 474a58e5-ccf9-4f63-85f1-3457b19b3673
+		lineageTag: e1f52c49-bb02-4f93-9177-53757bd64115
 		summarizeBy: sum
 		sourceColumn: team_id
 
@@ -12,7 +12,7 @@ table division_rankings
 
 	column team_name
 		dataType: string
-		lineageTag: 783c83c6-6d0d-4c96-95c3-cd90397694dd
+		lineageTag: 38971225-5e25-4cb4-9f3d-f3429e36c8d6
 		summarizeBy: none
 		sourceColumn: team_name
 
@@ -20,7 +20,7 @@ table division_rankings
 
 	column abbreviation
 		dataType: string
-		lineageTag: d585ea6d-d4c1-454b-8376-63fea22ade77
+		lineageTag: 5cc7b5b7-4198-47ba-a2d0-a3790da59598
 		summarizeBy: none
 		sourceColumn: abbreviation
 
@@ -28,7 +28,7 @@ table division_rankings
 
 	column division
 		dataType: string
-		lineageTag: 99c8b5ee-f9c0-4cc9-9021-0b8b15569678
+		lineageTag: 8d7675ff-e60e-4834-a18a-da5378cf98d1
 		summarizeBy: none
 		sourceColumn: division
 
@@ -36,7 +36,7 @@ table division_rankings
 
 	column league
 		dataType: string
-		lineageTag: 473bafe0-4b7d-43c9-8faf-76aba5090e0a
+		lineageTag: 8714f597-ec6f-4ea6-8374-a40c6608c09a
 		summarizeBy: none
 		sourceColumn: league
 
@@ -45,7 +45,7 @@ table division_rankings
 	column wins
 		dataType: int64
 		formatString: 0
-		lineageTag: f872cff5-4bcc-427e-b5d9-32fc7d616734
+		lineageTag: 420e80f7-4922-4436-862f-54f1598f69c1
 		summarizeBy: sum
 		sourceColumn: wins
 
@@ -54,7 +54,7 @@ table division_rankings
 	column losses
 		dataType: int64
 		formatString: 0
-		lineageTag: d929b387-0acb-476e-a9d1-a468563b7d62
+		lineageTag: 8e0a8c1c-d3dc-4551-93ee-7615dfaa3ec8
 		summarizeBy: sum
 		sourceColumn: losses
 
@@ -62,7 +62,7 @@ table division_rankings
 
 	column win_pct
 		dataType: double
-		lineageTag: 51da17cf-cb40-4931-90fb-e4358952c238
+		lineageTag: 8da8652e-1d8e-475c-a7d1-99548ea144f3
 		summarizeBy: sum
 		sourceColumn: win_pct
 
@@ -71,7 +71,7 @@ table division_rankings
 	column run_differential
 		dataType: int64
 		formatString: 0
-		lineageTag: a03c8d4a-7c94-4e64-aac1-8082cff92af2
+		lineageTag: b6fc89a8-c972-4642-a92d-187832800e93
 		summarizeBy: sum
 		sourceColumn: run_differential
 
@@ -79,7 +79,7 @@ table division_rankings
 
 	column pyth_win_pct
 		dataType: double
-		lineageTag: bdbd97c7-4b31-48aa-a80a-974a829f9c1e
+		lineageTag: cfdd60de-fcc1-4de6-82e9-92041dbb490f
 		summarizeBy: sum
 		sourceColumn: pyth_win_pct
 
@@ -88,7 +88,7 @@ table division_rankings
 	column division_rank
 		dataType: int64
 		formatString: 0
-		lineageTag: 06ed1801-903c-4cd4-b887-d86dc3fc8d5b
+		lineageTag: a559a62c-f4e7-408e-bfb5-bddd66dff729
 		summarizeBy: sum
 		sourceColumn: division_rank
 
@@ -96,7 +96,7 @@ table division_rankings
 
 	column games_back
 		dataType: double
-		lineageTag: 09bff40b-14b9-4f7b-8f0b-4c529eb58a9e
+		lineageTag: 5f0eea37-51bf-4323-a49a-49453e7b64c6
 		summarizeBy: sum
 		sourceColumn: games_back
 
@@ -104,19 +104,22 @@ table division_rankings
 
 	measure 'Cubs Wins' = CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112)
 		formatString: 0
-		lineageTag: 42019a2d-eef4-466a-b330-bd3b9f6320e8
+		lineageTag: 09d0d05e-da8c-42ab-af8b-c22221b3c744
 
 	measure 'Cubs Losses' = CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
 		formatString: 0
-		lineageTag: 0e14d195-9855-4206-814e-3ccdceaa469d
+		lineageTag: c4c8d18b-50b5-460d-bb82-6f4660aadcde
 
 	measure 'Cubs Games Back' = CALCULATE(MAX(division_rankings[games_back]), division_rankings[team_id] = 112)
 		formatString: 0.0
-		lineageTag: 953b123b-8987-432a-91e0-d6107d641316
+		lineageTag: 3ea78269-a3f8-4795-a6d6-f6e3793d3679
 
 	measure 'Cubs Division Rank' = CALCULATE(MAX(division_rankings[division_rank]), division_rankings[team_id] = 112)
 		formatString: 0
-		lineageTag: 15b351f7-648b-4cf0-901c-1cdfe7dab984
+		lineageTag: cb9049a0-870f-4bc4-b211-306f0515b26d
+
+	measure 'Cubs Record' = "" & CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112) & "-" & CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)
+		lineageTag: a35ff220-6b4d-4a8a-9d0b-3718682164f4
 
 	partition division_rankings = m
 		mode: import

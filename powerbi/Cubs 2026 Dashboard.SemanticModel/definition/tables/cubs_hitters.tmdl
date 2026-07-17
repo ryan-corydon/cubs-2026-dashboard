@@ -1,9 +1,9 @@
 table cubs_hitters
-	lineageTag: ac4fb00a-a65c-416d-9d05-25b9ee18fb07
+	lineageTag: 51f64ae4-0a7b-42a2-9803-149183a960d3
 
 	column player
 		dataType: string
-		lineageTag: 3dfcddff-ab1e-4e2a-924f-71ef0cb97f00
+		lineageTag: 2aafe53b-f4c0-495a-adbe-aa2eaae9a564
 		summarizeBy: none
 		sourceColumn: player
 
@@ -11,7 +11,7 @@ table cubs_hitters
 
 	column position
 		dataType: string
-		lineageTag: c27cbd02-dc8b-4cac-a619-e9b35d18f12b
+		lineageTag: c2978f65-f346-478b-9501-60a3010c54fe
 		summarizeBy: none
 		sourceColumn: position
 
@@ -20,7 +20,7 @@ table cubs_hitters
 	column G
 		dataType: int64
 		formatString: 0
-		lineageTag: dd8b5992-56b4-4a9b-8149-3746ee439ce7
+		lineageTag: c93baaa4-838b-47d0-8a71-e5b42092d4a8
 		summarizeBy: sum
 		sourceColumn: G
 
@@ -29,7 +29,7 @@ table cubs_hitters
 	column PA
 		dataType: int64
 		formatString: 0
-		lineageTag: 72fac5d9-947f-4ea1-b380-01b68ad921e0
+		lineageTag: f114a354-3f5e-4fd2-b5df-f5a74166822c
 		summarizeBy: sum
 		sourceColumn: PA
 
@@ -38,7 +38,7 @@ table cubs_hitters
 	column HR
 		dataType: int64
 		formatString: 0
-		lineageTag: 2613abf4-35df-4ab1-b646-e637fd029396
+		lineageTag: 996aada6-e9fb-45fd-b67d-5c7bb8b2ee70
 		summarizeBy: sum
 		sourceColumn: HR
 
@@ -47,7 +47,7 @@ table cubs_hitters
 	column RBI
 		dataType: int64
 		formatString: 0
-		lineageTag: 94d5cb4f-9b5b-46dc-ae40-6a28df4f7a54
+		lineageTag: b9ca56cd-ab8a-4087-859c-0cb46a3cf9e4
 		summarizeBy: sum
 		sourceColumn: RBI
 
@@ -55,7 +55,7 @@ table cubs_hitters
 
 	column AVG
 		dataType: double
-		lineageTag: 5da01126-bae3-4b6c-ac91-990ec48fb22e
+		lineageTag: 3dc318b7-21d7-4168-9693-29d0695279f2
 		summarizeBy: sum
 		sourceColumn: AVG
 
@@ -63,7 +63,7 @@ table cubs_hitters
 
 	column OBP
 		dataType: double
-		lineageTag: d5b8056b-189b-4cd1-9e36-e11f4d9fedb7
+		lineageTag: 3a649bdf-0608-44c7-bcd3-af8dad1f38fb
 		summarizeBy: sum
 		sourceColumn: OBP
 
@@ -71,7 +71,7 @@ table cubs_hitters
 
 	column SLG
 		dataType: double
-		lineageTag: 4cb98d2f-75a5-4340-9c1e-401e24e856c8
+		lineageTag: dbea45ad-6a35-4544-b604-6cdf7b029d70
 		summarizeBy: sum
 		sourceColumn: SLG
 
@@ -79,7 +79,7 @@ table cubs_hitters
 
 	column OPS
 		dataType: double
-		lineageTag: 7c810a4d-4961-4b89-bd53-127624b6e72f
+		lineageTag: 5e3f6f90-e659-46b6-a960-ceb26e30a5a7
 		summarizeBy: sum
 		sourceColumn: OPS
 
@@ -87,7 +87,7 @@ table cubs_hitters
 
 	column OPS_plus
 		dataType: double
-		lineageTag: f8b508df-301a-4688-bffc-f7535fc05e37
+		lineageTag: d4cd3c83-4a41-4f3b-9f6f-43c91367dfee
 		summarizeBy: sum
 		sourceColumn: OPS_plus
 
@@ -95,7 +95,7 @@ table cubs_hitters
 
 	column WAR
 		dataType: double
-		lineageTag: 70299807-953d-4214-acc8-8e700d8ef4ab
+		lineageTag: e3547bc4-643b-4938-a023-2cb7faa9000e
 		summarizeBy: sum
 		sourceColumn: WAR
 

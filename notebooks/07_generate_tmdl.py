@@ -51,6 +51,12 @@ MEASURES = {
         ("Cubs Losses", 'CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)', "0"),
         ("Cubs Games Back", 'CALCULATE(MAX(division_rankings[games_back]), division_rankings[team_id] = 112)', "0.0"),
         ("Cubs Division Rank", 'CALCULATE(MAX(division_rankings[division_rank]), division_rankings[team_id] = 112)', "0"),
+        (
+            "Cubs Record",
+            '"" & CALCULATE(MAX(division_rankings[wins]), division_rankings[team_id] = 112) '
+            '& "-" & CALCULATE(MAX(division_rankings[losses]), division_rankings[team_id] = 112)',
+            None,
+        ),
     ],
 }
 
@@ -79,7 +85,8 @@ for table_name in TABLES:
 
     for name, expr, fmt in MEASURES.get(table_name, []):
         lines.append(f"\tmeasure '{name}' = {expr}")
-        lines.append(f"\t\tformatString: {fmt}")
+        if fmt:
+            lines.append(f"\t\tformatString: {fmt}")
         lines.append(f"\t\tlineageTag: {guid()}")
         lines.append("")
 
