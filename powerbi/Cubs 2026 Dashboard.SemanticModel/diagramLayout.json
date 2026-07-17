@@ -111,6 +111,32 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2272,
+            "y": 50
+          },
+          "nodeIndex": "cubs_last_10_games",
+          "nodeLineageTag": "4d94d67e-19e4-4022-b1e4-86ab44e6c007",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2556,
+            "y": 62
+          },
+          "nodeIndex": "cubs_upcoming_games",
+          "nodeLineageTag": "6d6e96d8-98e2-46ce-b160-0a328d9b8ff9",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",

@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "91965284-76bb-4048-97ef-eb1776a268e8",
   "position": {
-    "x": 640,
-    "y": 249.96960486322189,
+    "x": 20.425531914893618,
+    "y": 231.48936170212767,
     "z": 1009,
-    "height": 450.33434650455928,
+    "height": 250.94224924012158,
     "width": 579.69604863221889,
     "tabOrder": 1009
   },
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "cubs_last_10_games.date",
-              "nativeQueryRef": "date"
+              "nativeQueryRef": "Date",
+              "displayName": "Date"
             },
             {
               "field": {
@@ -41,7 +42,8 @@
                 }
               },
               "queryRef": "cubs_last_10_games.opponent",
-              "nativeQueryRef": "opponent"
+              "nativeQueryRef": "Opponent",
+              "displayName": "Opponent"
             },
             {
               "field": {
@@ -55,7 +57,8 @@
                 }
               },
               "queryRef": "cubs_last_10_games.home_away",
-              "nativeQueryRef": "home_away"
+              "nativeQueryRef": "Location",
+              "displayName": "Location"
             },
             {
               "field": {
@@ -69,7 +72,8 @@
                 }
               },
               "queryRef": "cubs_last_10_games.result",
-              "nativeQueryRef": "result"
+              "nativeQueryRef": "Result",
+              "displayName": "Result"
             },
             {
               "field": {
@@ -83,11 +87,71 @@
                 }
               },
               "queryRef": "cubs_last_10_games.score",
-              "nativeQueryRef": "score"
+              "nativeQueryRef": "Score",
+              "displayName": "Score"
             }
           ]
         }
       }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "cubs_last_10_games.score"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "cubs_last_10_games.result"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
@@ -104,5 +168,79 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4afa7ea023b14e64073b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_last_10_games"
+              }
+            },
+            "Property": "date"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5c412a19627d61c33dbb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_last_10_games"
+              }
+            },
+            "Property": "opponent"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b104681e5285938cd186",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_last_10_games"
+              }
+            },
+            "Property": "home_away"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ecb90a51ddc0a4ff3588",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_last_10_games"
+              }
+            },
+            "Property": "result"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dbcb931df3b058e6f321",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cubs_last_10_games"
+              }
+            },
+            "Property": "score"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }
